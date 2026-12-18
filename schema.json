@@ -1,1 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Shaheen Voice Home Command Schema",
+  "type": "object",
+  "required": [
+    "text",
+    "intent",
+    "contact",
+    "app",
+    "message",
+    "language",
+    "needs_confirmation"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "intent": {
+      "type": "string",
+      "enum": [
+        "make_call",
+        "send_message",
+        "open_app",
+        "toggle_setting",
+        "set_reminder"
+      ]
+    },
+    "contact": {
+      "type": ["string", "null"]
+    },
+    "app": {
+      "type": "string",
+      "minLength": 1
+    },
+    "message": {
+      "type": ["string", "null"]
+    },
+    "language": {
+      "type": "string",
+      "enum": ["ur", "ur-Latn", "en"]
+    },
+    "needs_confirmation": {
+      "type": "boolean"
+    }
+  }
+}
 
