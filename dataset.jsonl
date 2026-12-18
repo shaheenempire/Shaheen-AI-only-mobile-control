@@ -1,0 +1,868 @@
+{"text":"عمر کو ایمو سے کال ملا دو","intent":"make_call","contact":"عمر","app":"imo","message":null,"language":"ur","needs_confirmation":true}
+{"text":"عمر کو میسج کر دو کہ کیا حال ہے، فری ہو کر کال کر دینا","intent":"send_message","contact":"عمر","app":"default","message":"کیا حال ہے، فری ہو کر کال کر دینا","language":"ur","needs_confirmation":true}
+{"text":"امی کو فون کرو","intent":"make_call","contact":"امی","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"ٹارچ آن کر دو","intent":"toggle_setting","contact":null,"app":"torch","message":"on","language":"ur","needs_confirmation":false}
+{"text":"وائی فائی بند کر دو","intent":"toggle_setting","contact":null,"app":"wifi","message":"off","language":"ur","needs_confirmation":false}
+{"text":"شام 5 بجے کا ریمائنڈر لگا دو","intent":"set_reminder","contact":null,"app":"clock","message":"شام 5 بجے","language":"ur","needs_confirmation":false}
+{"text":"یوٹیوب کھولو","intent":"open_app","contact":null,"app":"youtube","message":null,"language":"ur","needs_confirmation":false}
+{"text":"احمد کو ایس ایم ایس بھیجو کہ میں پہنچ گیا ہوں","intent":"send_message","contact":"احمد","app":"sms","message":"میں پہنچ گیا ہوں","language":"ur","needs_confirmation":true}
+{"text":"ابو کو واٹس ایپ پر کال کرو","intent":"make_call","contact":"ابو","app":"whatsapp","message":null,"language":"ur","needs_confirmation":true}
+{"text":"سعد کو واٹس ایپ میسج بھیجو کہ کھانا تیار ہے","intent":"send_message","contact":"سعد","app":"whatsapp","message":"کھانا تیار ہے","language":"ur","needs_confirmation":true}
+{"text":"ٹارچ بند کر دو","intent":"toggle_setting","contact":null,"app":"torch","message":"off","language":"ur","needs_confirmation":false}
+{"text":"وائی فائی آن کر دو","intent":"toggle_setting","contact":null,"app":"wifi","message":"on","language":"ur","needs_confirmation":false}
+{"text":"بلوٹوتھ آن کر دو","intent":"toggle_setting","contact":null,"app":"bluetooth","message":"on","language":"ur","needs_confirmation":false}
+{"text":"بلوٹوتھ بند کر دو","intent":"toggle_setting","contact":null,"app":"bluetooth","message":"off","language":"ur","needs_confirmation":false}
+{"text":"موبائل ڈیٹا آن کر دو","intent":"toggle_setting","contact":null,"app":"mobile_data","message":"on","language":"ur","needs_confirmation":false}
+{"text":"موبائل ڈیٹا بند کر دو","intent":"toggle_setting","contact":null,"app":"mobile_data","message":"off","language":"ur","needs_confirmation":false}
+{"text":"سائلنٹ موڈ لگا دو","intent":"toggle_setting","contact":null,"app":"sound","message":"silent","language":"ur","needs_confirmation":false}
+{"text":"آواز تیز کر دو","intent":"toggle_setting","contact":null,"app":"volume","message":"up","language":"ur","needs_confirmation":false}
+{"text":"آواز کم کر دو","intent":"toggle_setting","contact":null,"app":"volume","message":"down","language":"ur","needs_confirmation":false}
+{"text":"برائٹنس بڑھا دو","intent":"toggle_setting","contact":null,"app":"brightness","message":"up","language":"ur","needs_confirmation":false}
+{"text":"برائٹنس کم کر دو","intent":"toggle_setting","contact":null,"app":"brightness","message":"down","language":"ur","needs_confirmation":false}
+{"text":"صبح 6 بجے کا الارم لگا دو","intent":"set_reminder","contact":null,"app":"clock","message":"صبح 6 بجے","language":"ur","needs_confirmation":false}
+{"text":"رات 10 بجے دوائی کھانے کا ریمائنڈر لگا دو","intent":"set_reminder","contact":null,"app":"clock","message":"رات 10 بجے دوائی کھانے کا","language":"ur","needs_confirmation":false}
+{"text":"جمعہ کو 2 بجے کی یاد دہانی لگا دو","intent":"set_reminder","contact":null,"app":"clock","message":"جمعہ کو 2 بجے","language":"ur","needs_confirmation":false}
+{"text":"کیمرہ کھولو","intent":"open_app","contact":null,"app":"camera","message":null,"language":"ur","needs_confirmation":false}
+{"text":"واٹس ایپ کھولو","intent":"open_app","contact":null,"app":"whatsapp","message":null,"language":"ur","needs_confirmation":false}
+{"text":"ایمو کھولو","intent":"open_app","contact":null,"app":"imo","message":null,"language":"ur","needs_confirmation":false}
+{"text":"کیلکولیٹر کھولو","intent":"open_app","contact":null,"app":"calculator","message":null,"language":"ur","needs_confirmation":false}
+{"text":"سیٹنگز کھولو","intent":"open_app","contact":null,"app":"settings","message":null,"language":"ur","needs_confirmation":false}
+{"text":"گیلری کھولو","intent":"open_app","contact":null,"app":"gallery","message":null,"language":"ur","needs_confirmation":false}
+{"text":"فون ڈائلر کھولو","intent":"open_app","contact":null,"app":"phone","message":null,"language":"ur","needs_confirmation":false}
+{"text":"میسجز کھولو","intent":"open_app","contact":null,"app":"messages","message":null,"language":"ur","needs_confirmation":false}
+{"text":"بلی کو ایمو پر میسج کر دو کہ تصویر بھیج دی ہے","intent":"send_message","contact":"بلی","app":"imo","message":"تصویر بھیج دی ہے","language":"ur","needs_confirmation":true}
+{"text":"دادا کو کال ملا دو","intent":"make_call","contact":"دادا","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"دادی کو ایمو سے کال کرو","intent":"make_call","contact":"دادی","app":"imo","message":null,"language":"ur","needs_confirmation":true}
+{"text":"خالد کو واٹس ایپ پر وائس نوٹ کے لیے میسج کرو کہ میں راستے میں ہوں","intent":"send_message","contact":"خالد","app":"whatsapp","message":"میں راستے میں ہوں","language":"ur","needs_confirmation":true}
+{"text":"عائشہ کو میسج بھیجو کہ کل چھٹی ہے","intent":"send_message","contact":"عائشہ","app":"default","message":"کل چھٹی ہے","language":"ur","needs_confirmation":true}
+{"text":"حسان کو فون کر کے بتاؤ کہ میٹنگ ملتوی ہو گئی ہے؟ نہیں، بس کال ملا دو","intent":"make_call","contact":"حسان","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"زین کو ایمو سے کال کرو","intent":"make_call","contact":"زین","app":"imo","message":null,"language":"ur","needs_confirmation":true}
+{"text":"فہد کو ایس ایم ایس کر دو کہ پانچ منٹ میں آ رہا ہوں","intent":"send_message","contact":"فہد","app":"sms","message":"پانچ منٹ میں آ رہا ہوں","language":"ur","needs_confirmation":true}
+{"text":"مریم کو واٹس ایپ پر میسج کرو کہ نمبر سیو کر لینا","intent":"send_message","contact":"مریم","app":"whatsapp","message":"نمبر سیو کر لینا","language":"ur","needs_confirmation":true}
+{"text":"اسد کو کال ملا دو","intent":"make_call","contact":"اسد","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"بھائی کو ایمو پر کال کرو","intent":"make_call","contact":"بھائی","app":"imo","message":null,"language":"ur","needs_confirmation":true}
+{"text":"بہن کو میسج کر دو کہ گھر پہنچ گئے؟","intent":"send_message","contact":"بہن","app":"default","message":"گھر پہنچ گئے؟","language":"ur","needs_confirmation":true}
+{"text":"ڈاکٹر صاحب کو کال ملا دو","intent":"make_call","contact":"ڈاکٹر صاحب","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"استاد جی کو ایس ایم ایس بھیجو کہ میں آج نہیں آ سکوں گا","intent":"send_message","contact":"استاد جی","app":"sms","message":"میں آج نہیں آ سکوں گا","language":"ur","needs_confirmation":true}
+{"text":"ایئرپلین موڈ آن کر دو","intent":"toggle_setting","contact":null,"app":"airplane_mode","message":"on","language":"ur","needs_confirmation":false}
+{"text":"ایئرپلین موڈ بند کر دو","intent":"toggle_setting","contact":null,"app":"airplane_mode","message":"off","language":"ur","needs_confirmation":false}
+{"text":"کلاک کھولو","intent":"open_app","contact":null,"app":"clock","message":null,"language":"ur","needs_confirmation":false}
+{"text":"عمر کو دوبارہ کال کر دو","intent":"make_call","contact":"عمر","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"عمر کو ایمو پر ویڈیو کال کر دو","intent":"make_call","contact":"عمر","app":"imo","message":"video","language":"ur","needs_confirmation":true}
+{"text":"عمر کو واٹس ایپ پر کال ملا دو","intent":"make_call","contact":"عمر","app":"whatsapp","message":null,"language":"ur","needs_confirmation":true}
+{"text":"عمر کو میسج کر دو کہ میں ابھی مصروف ہوں","intent":"send_message","contact":"عمر","app":"default","message":"میں ابھی مصروف ہوں","language":"ur","needs_confirmation":true}
+{"text":"امی کو ایمو سے کال کرو","intent":"make_call","contact":"امی","app":"imo","message":null,"language":"ur","needs_confirmation":true}
+{"text":"امی کو میسج بھیجو کہ میں نے کھانا کھا لیا ہے","intent":"send_message","contact":"امی","app":"default","message":"میں نے کھانا کھا لیا ہے","language":"ur","needs_confirmation":true}
+{"text":"ابو کو فون ملا دو","intent":"make_call","contact":"ابو","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"ابو کو ایس ایم ایس کرو کہ گاڑی میں تیل ڈلوا لیا ہے","intent":"send_message","contact":"ابو","app":"sms","message":"گاڑی میں تیل ڈلوا لیا ہے","language":"ur","needs_confirmation":true}
+{"text":"سعد کو کال کرو","intent":"make_call","contact":"سعد","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"سعد کو ایمو پر میسج بھیجو کہ فائل مل گئی ہے","intent":"send_message","contact":"سعد","app":"imo","message":"فائل مل گئی ہے","language":"ur","needs_confirmation":true}
+{"text":"احمد کو کال ملا دو","intent":"make_call","contact":"احمد","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"احمد کو واٹس ایپ پر میسج کرو کہ کل ملیں گے","intent":"send_message","contact":"احمد","app":"whatsapp","message":"کل ملیں گے","language":"ur","needs_confirmation":true}
+{"text":"اسکرین ریکارڈنگ آن کر دو","intent":"toggle_setting","contact":null,"app":"screen_recorder","message":"on","language":"ur","needs_confirmation":false}
+{"text":"اسکرین ریکارڈنگ بند کر دو","intent":"toggle_setting","contact":null,"app":"screen_recorder","message":"off","language":"ur","needs_confirmation":false}
+{"text":"ڈو ناٹ ڈسٹرب آن کر دو","intent":"toggle_setting","contact":null,"app":"dnd","message":"on","language":"ur","needs_confirmation":false}
+{"text":"ڈو ناٹ ڈسٹرب بند کر دو","intent":"toggle_setting","contact":null,"app":"dnd","message":"off","language":"ur","needs_confirmation":false}
+{"text":"وائبریشن موڈ لگا دو","intent":"toggle_setting","contact":null,"app":"sound","message":"vibrate","language":"ur","needs_confirmation":false}
+{"text":"رنگ موڈ لگا دو","intent":"toggle_setting","contact":null,"app":"sound","message":"ring","language":"ur","needs_confirmation":false}
+{"text":"آٹو روٹیٹ آن کر دو","intent":"toggle_setting","contact":null,"app":"auto_rotate","message":"on","language":"ur","needs_confirmation":false}
+{"text":"آٹو روٹیٹ بند کر دو","intent":"toggle_setting","contact":null,"app":"auto_rotate","message":"off","language":"ur","needs_confirmation":false}
+{"text":"لوکیشن آن کر دو","intent":"toggle_setting","contact":null,"app":"location","message":"on","language":"ur","needs_confirmation":false}
+{"text":"لوکیشن بند کر دو","intent":"toggle_setting","contact":null,"app":"location","message":"off","language":"ur","needs_confirmation":false}
+{"text":"پاور سیونگ موڈ آن کر دو","intent":"toggle_setting","contact":null,"app":"battery_saver","message":"on","language":"ur","needs_confirmation":false}
+{"text":"پاور سیونگ موڈ بند کر دو","intent":"toggle_setting","contact":null,"app":"battery_saver","message":"off","language":"ur","needs_confirmation":false}
+{"text":"کل 8 بجے کا الارم لگا دو","intent":"set_reminder","contact":null,"app":"clock","message":"کل 8 بجے","language":"ur","needs_confirmation":false}
+{"text":"دوپہر 1 بجے نماز کا ریمائنڈر لگا دو","intent":"set_reminder","contact":null,"app":"clock","message":"دوپہر 1 بجے نماز","language":"ur","needs_confirmation":false}
+{"text":"آدھے گھنٹے بعد کا ریمائنڈر لگا دو","intent":"set_reminder","contact":null,"app":"clock","message":"30 منٹ بعد","language":"ur","needs_confirmation":false}
+{"text":"پیر کی صبح 9 بجے کی یاد دہانی لگا دو","intent":"set_reminder","contact":null,"app":"clock","message":"پیر صبح 9 بجے","language":"ur","needs_confirmation":false}
+{"text":"کروم کھولو","intent":"open_app","contact":null,"app":"chrome","message":null,"language":"ur","needs_confirmation":false}
+{"text":"فائل منیجر کھولو","intent":"open_app","contact":null,"app":"files","message":null,"language":"ur","needs_confirmation":false}
+{"text":"پلے اسٹور کھولو","intent":"open_app","contact":null,"app":"play_store","message":null,"language":"ur","needs_confirmation":false}
+{"text":"ایمیزون ایپ اسٹور کھولو","intent":"open_app","contact":null,"app":"amazon_appstore","message":null,"language":"ur","needs_confirmation":false}
+{"text":"گٹ ہب کھولو","intent":"open_app","contact":null,"app":"github","message":null,"language":"ur","needs_confirmation":false}
+{"text":"نوٹس ایپ کھولو","intent":"open_app","contact":null,"app":"notes","message":null,"language":"ur","needs_confirmation":false}
+{"text":"ای میل کھولو","intent":"open_app","contact":null,"app":"email","message":null,"language":"ur","needs_confirmation":false}
+{"text":"میوزک پلیئر کھولو","intent":"open_app","contact":null,"app":"music","message":null,"language":"ur","needs_confirmation":false}
+{"text":"بلی کو کال ملا دو","intent":"make_call","contact":"بلی","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"خالد کو ایمو سے کال کرو","intent":"make_call","contact":"خالد","app":"imo","message":null,"language":"ur","needs_confirmation":true}
+{"text":"عائشہ کو واٹس ایپ پر میسج کرو کہ کلاس شروع ہو گئی ہے","intent":"send_message","contact":"عائشہ","app":"whatsapp","message":"کلاس شروع ہو گئی ہے","language":"ur","needs_confirmation":true}
+{"text":"حسان کو ایس ایم ایس بھیجو کہ مجھے فون کرو","intent":"send_message","contact":"حسان","app":"sms","message":"مجھے فون کرو","language":"ur","needs_confirmation":true}
+{"text":"زین کو میسج کر دو کہ میں نے ایپ اپ ڈیٹ کر دی ہے","intent":"send_message","contact":"زین","app":"default","message":"میں نے ایپ اپ ڈیٹ کر دی ہے","language":"ur","needs_confirmation":true}
+{"text":"فہد کو کال کرو","intent":"make_call","contact":"فہد","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"مریم کو ایمو پر میسج کرو کہ پکچر اچھی ہے","intent":"send_message","contact":"مریم","app":"imo","message":"پکچر اچھی ہے","language":"ur","needs_confirmation":true}
+{"text":"اسد کو واٹس ایپ کال ملا دو","intent":"make_call","contact":"اسد","app":"whatsapp","message":null,"language":"ur","needs_confirmation":true}
+{"text":"بھائی کو میسج کر دو کہ دکان کھلی ہے کیا","intent":"send_message","contact":"بھائی","app":"default","message":"دکان کھلی ہے کیا","language":"ur","needs_confirmation":true}
+{"text":"بہن کو ایمو سے کال ملا دو","intent":"make_call","contact":"بہن","app":"imo","message":null,"language":"ur","needs_confirmation":true}
+{"text":"دادا کو میسج بھیجو کہ دعا کیجئے گا","intent":"send_message","contact":"دادا","app":"default","message":"دعا کیجئے گا","language":"ur","needs_confirmation":true}
+{"text":"دادی کو فون کر کے مت بتاؤ، بس واٹس ایپ میسج کر دو کہ خیریت ہے","intent":"send_message","contact":"دادی","app":"whatsapp","message":"خیریت ہے","language":"ur","needs_confirmation":true}
+{"text":"ڈاکٹر صاحب کو ایس ایم ایس کرو کہ اپوائنٹمنٹ کنفرم کر دیں","intent":"send_message","contact":"ڈاکٹر صاحب","app":"sms","message":"اپوائنٹمنٹ کنفرم کر دیں","language":"ur","needs_confirmation":true}
+{"text":"استاد جی کو کال ملا دو","intent":"make_call","contact":"استاد جی","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"آواز میوٹ کر دو","intent":"toggle_setting","contact":null,"app":"volume","message":"mute","language":"ur","needs_confirmation":false}
+{"text":"کیا حال ہے، سکرین شاٹ لے لو","intent":"toggle_setting","contact":null,"app":"screenshot","message":"capture","language":"ur","needs_confirmation":false}
+{"text":"اسکرین شاٹ لے لو","intent":"toggle_setting","contact":null,"app":"screenshot","message":"capture","language":"ur","needs_confirmation":false}
+{"text":"فون لاک کر دو","intent":"toggle_setting","contact":null,"app":"lock_screen","message":"lock","language":"ur","needs_confirmation":false}
+{"text":"فون ری سٹارٹ کر دو","intent":"toggle_setting","contact":null,"app":"power","message":"restart","language":"ur","needs_confirmation":true}
+{"text":"فون بند کر دو","intent":"toggle_setting","contact":null,"app":"power","message":"shutdown","language":"ur","needs_confirmation":true}
+{"text":"بیٹری کتنی ہے بتاؤ","intent":"toggle_setting","contact":null,"app":"battery","message":"status","language":"ur","needs_confirmation":false}
+{"text":"وقت کیا ہوا ہے","intent":"toggle_setting","contact":null,"app":"clock","message":"time","language":"ur","needs_confirmation":false}
+{"text":"آج کی تاریخ کیا ہے","intent":"toggle_setting","contact":null,"app":"clock","message":"date","language":"ur","needs_confirmation":false}
+{"text":"ٹائمر 5 منٹ کا لگا دو","intent":"set_reminder","contact":null,"app":"clock","message":"timer 5 minutes","language":"ur","needs_confirmation":false}
+{"text":"الارم بند کر دو","intent":"toggle_setting","contact":null,"app":"clock","message":"alarm_off","language":"ur","needs_confirmation":false}
+{"text":"سارے الارم دکھاؤ","intent":"open_app","contact":null,"app":"clock","message":"alarms","language":"ur","needs_confirmation":false}
+{"text":"مسڈ کالز دکھاؤ","intent":"open_app","contact":null,"app":"phone","message":"missed_calls","language":"ur","needs_confirmation":false}
+{"text":"آخری نمبر پر کال ملا دو","intent":"make_call","contact":"last_call","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"اسپیکر آن کر دو","intent":"toggle_setting","contact":null,"app":"call_audio","message":"speaker_on","language":"ur","needs_confirmation":false}
+{"text":"اسپیکر بند کر دو","intent":"toggle_setting","contact":null,"app":"call_audio","message":"speaker_off","language":"ur","needs_confirmation":false}
+{"text":"کال کاٹ دو","intent":"toggle_setting","contact":null,"app":"phone","message":"end_call","language":"ur","needs_confirmation":false}
+{"text":"کال اٹھا لو","intent":"toggle_setting","contact":null,"app":"phone","message":"answer_call","language":"ur","needs_confirmation":false}
+{"text":"نیا کانٹیکٹ سیو کرو","intent":"open_app","contact":null,"app":"contacts","message":"add","language":"ur","needs_confirmation":false}
+{"text":"عمر کا نمبر ڈھونڈو","intent":"open_app","contact":"عمر","app":"contacts","message":"search","language":"ur","needs_confirmation":false}
+{"text":"واٹس ایپ پر وائس نوٹ بھیجو","intent":"open_app","contact":null,"app":"whatsapp","message":"voice_note","language":"ur","needs_confirmation":false}
+{"text":"واٹس ایپ پر آخری میسج پڑھو","intent":"open_app","contact":null,"app":"whatsapp","message":"read_last","language":"ur","needs_confirmation":false}
+{"text":"ایمو پر ویڈیو کال کرو","intent":"make_call","contact":null,"app":"imo","message":"video","language":"ur","needs_confirmation":true}
+{"text":"ایمو پر آخری چیٹ کھولو","intent":"open_app","contact":null,"app":"imo","message":"last_chat","language":"ur","needs_confirmation":false}
+{"text":"ایس ایم ایس پڑھو","intent":"open_app","contact":null,"app":"sms","message":"read","language":"ur","needs_confirmation":false}
+{"text":"یوٹیوب پر سرچ کرو","intent":"open_app","contact":null,"app":"youtube","message":"search","language":"ur","needs_confirmation":false}
+{"text":"گانا چلاؤ","intent":"toggle_setting","contact":null,"app":"music","message":"play","language":"ur","needs_confirmation":false}
+{"text":"گانا روک دو","intent":"toggle_setting","contact":null,"app":"music","message":"pause","language":"ur","needs_confirmation":false}
+{"text":"اگلا گانا چلاؤ","intent":"toggle_setting","contact":null,"app":"music","message":"next","language":"ur","needs_confirmation":false}
+{"text":"پچھلا گانا چلاؤ","intent":"toggle_setting","contact":null,"app":"music","message":"previous","language":"ur","needs_confirmation":false}
+{"text":"آواز فل کر دو","intent":"toggle_setting","contact":null,"app":"volume","message":"max","language":"ur","needs_confirmation":false}
+{"text":"آواز آدھی کر دو","intent":"toggle_setting","contact":null,"app":"volume","message":"50","language":"ur","needs_confirmation":false}
+{"text":"رنگ والی آواز تیز کر دو","intent":"toggle_setting","contact":null,"app":"ring_volume","message":"up","language":"ur","needs_confirmation":false}
+{"text":"میڈیا والی آواز کم کر دو","intent":"toggle_setting","contact":null,"app":"media_volume","message":"down","language":"ur","needs_confirmation":false}
+{"text":"برائٹنس آٹو پر کر دو","intent":"toggle_setting","contact":null,"app":"brightness","message":"auto","language":"ur","needs_confirmation":false}
+{"text":"برائٹنس فل کر دو","intent":"toggle_setting","contact":null,"app":"brightness","message":"max","language":"ur","needs_confirmation":false}
+{"text":"ڈارک موڈ آن کر دو","intent":"toggle_setting","contact":null,"app":"dark_mode","message":"on","language":"ur","needs_confirmation":false}
+{"text":"ڈارک موڈ بند کر دو","intent":"toggle_setting","contact":null,"app":"dark_mode","message":"off","language":"ur","needs_confirmation":false}
+{"text":"ہاٹ اسپاٹ آن کر دو","intent":"toggle_setting","contact":null,"app":"hotspot","message":"on","language":"ur","needs_confirmation":false}
+{"text":"ہاٹ اسپاٹ بند کر دو","intent":"toggle_setting","contact":null,"app":"hotspot","message":"off","language":"ur","needs_confirmation":false}
+{"text":"این ایف سی آن کر دو","intent":"toggle_setting","contact":null,"app":"nfc","message":"on","language":"ur","needs_confirmation":false}
+{"text":"این ایف سی بند کر دو","intent":"toggle_setting","contact":null,"app":"nfc","message":"off","language":"ur","needs_confirmation":false}
+{"text":"نوٹیفکیشن پینل کھولو","intent":"toggle_setting","contact":null,"app":"notifications","message":"open","language":"ur","needs_confirmation":false}
+{"text":"نوٹیفکیشن صاف کر دو","intent":"toggle_setting","contact":null,"app":"notifications","message":"clear","language":"ur","needs_confirmation":false}
+{"text":"کوئک سیٹنگز کھولو","intent":"toggle_setting","contact":null,"app":"quick_settings","message":"open","language":"ur","needs_confirmation":false}
+{"text":"تازہ ترین ایپس بند کر دو","intent":"toggle_setting","contact":null,"app":"recents","message":"clear_all","language":"ur","needs_confirmation":false}
+{"text":"وائی فائی سیٹنگز کھولو","intent":"open_app","contact":null,"app":"settings","message":"wifi","language":"ur","needs_confirmation":false}
+{"text":"بلوٹوتھ سیٹنگز کھولو","intent":"open_app","contact":null,"app":"settings","message":"bluetooth","language":"ur","needs_confirmation":false}
+{"text":"بیٹری سیٹنگز کھولو","intent":"open_app","contact":null,"app":"settings","message":"battery","language":"ur","needs_confirmation":false}
+{"text":"اسٹوریج دکھاؤ","intent":"open_app","contact":null,"app":"settings","message":"storage","language":"ur","needs_confirmation":false}
+{"text":"ایپ منیجر کھولو","intent":"open_app","contact":null,"app":"settings","message":"apps","language":"ur","needs_confirmation":false}
+{"text":"کیمرہ فرنٹ پر کرو","intent":"toggle_setting","contact":null,"app":"camera","message":"front","language":"ur","needs_confirmation":false}
+{"text":"ویڈیو ریکارڈنگ شروع کرو","intent":"toggle_setting","contact":null,"app":"camera","message":"record_video","language":"ur","needs_confirmation":false}
+{"text":"فوٹو کھینچو","intent":"toggle_setting","contact":null,"app":"camera","message":"take_photo","language":"ur","needs_confirmation":false}
+{"text":"فلیش آن کر دو","intent":"toggle_setting","contact":null,"app":"camera","message":"flash_on","language":"ur","needs_confirmation":false}
+{"text":"فلیش بند کر دو","intent":"toggle_setting","contact":null,"app":"camera","message":"flash_off","language":"ur","needs_confirmation":false}
+{"text":"گوگل میپس کھولو","intent":"open_app","contact":null,"app":"maps","message":null,"language":"ur","needs_confirmation":false}
+{"text":"گھر کا راستہ دکھاؤ","intent":"open_app","contact":null,"app":"maps","message":"home","language":"ur","needs_confirmation":false}
+{"text":"موسم کا حال بتاؤ","intent":"open_app","contact":null,"app":"weather","message":null,"language":"ur","needs_confirmation":false}
+{"text":"کیلنڈر کھولو","intent":"open_app","contact":null,"app":"calendar","message":null,"language":"ur","needs_confirmation":false}
+{"text":"نیا نوٹ بناؤ","intent":"open_app","contact":null,"app":"notes","message":"new","language":"ur","needs_confirmation":false}
+{"text":"وائس ریکارڈر کھولو","intent":"open_app","contact":null,"app":"recorder","message":null,"language":"ur","needs_confirmation":false}
+{"text":"ریکارڈنگ شروع کر دو","intent":"toggle_setting","contact":null,"app":"recorder","message":"start","language":"ur","needs_confirmation":false}
+{"text":"ریکارڈنگ روک دو","intent":"toggle_setting","contact":null,"app":"recorder","message":"stop","language":"ur","needs_confirmation":false}
+{"text":"فائلز میں ڈاؤن لوڈز کھولو","intent":"open_app","contact":null,"app":"files","message":"downloads","language":"ur","needs_confirmation":false}
+{"text":"حالیہ تصاویر دکھاؤ","intent":"open_app","contact":null,"app":"gallery","message":"recent","language":"ur","needs_confirmation":false}
+{"text":"براؤزر میں نیا ٹیب کھولو","intent":"open_app","contact":null,"app":"chrome","message":"new_tab","language":"ur","needs_confirmation":false}
+{"text":"ہسٹری صاف کر دو","intent":"open_app","contact":null,"app":"chrome","message":"clear_history","language":"ur","needs_confirmation":true}
+{"text":"یوٹیوب اسٹوڈیو کھولو","intent":"open_app","contact":null,"app":"yt_studio","message":null,"language":"ur","needs_confirmation":false}
+{"text":"ٹک ٹاک کھولو","intent":"open_app","contact":null,"app":"tiktok","message":null,"language":"ur","needs_confirmation":false}
+{"text":"انسٹاگرام کھولو","intent":"open_app","contact":null,"app":"instagram","message":null,"language":"ur","needs_confirmation":false}
+{"text":"فیس بک کھولو","intent":"open_app","contact":null,"app":"facebook","message":null,"language":"ur","needs_confirmation":false}
+{"text":"ٹیلیگرام کھولو","intent":"open_app","contact":null,"app":"telegram","message":null,"language":"ur","needs_confirmation":false}
+{"text":"اسنیپ چیٹ کھولو","intent":"open_app","contact":null,"app":"snapchat","message":null,"language":"ur","needs_confirmation":false}
+{"text":"ریڈیو چلاؤ","intent":"open_app","contact":null,"app":"radio","message":null,"language":"ur","needs_confirmation":false}
+{"text":"ایف ایم کھولو","intent":"open_app","contact":null,"app":"fm","message":null,"language":"ur","needs_confirmation":false}
+{"text":"کبھی کبھار والا موڈ نہیں، بس سادہ موڈ آن کر دو","intent":"toggle_setting","contact":null,"app":"simple_mode","message":"on","language":"ur","needs_confirmation":false}
+{"text":"بڑا فونٹ آن کر دو","intent":"toggle_setting","contact":null,"app":"accessibility","message":"large_font_on","language":"ur","needs_confirmation":false}
+{"text":"اسکرین ریڈر آن کر دو","intent":"toggle_setting","contact":null,"app":"accessibility","message":"talkback_on","language":"ur","needs_confirmation":true}
+{"text":"انٹرنیٹ اسپیڈ چیک کرو","intent":"open_app","contact":null,"app":"browser","message":"speed_test","language":"ur","needs_confirmation":false}
+{"text":"عمر کو میسج کر دو کہ میں گھر پہنچ گیا ہوں","intent":"send_message","contact":"عمر","app":"default","message":"میں گھر پہنچ گیا ہوں","language":"ur","needs_confirmation":true}
+{"text":"عمر کو واٹس ایپ پر کال کرو کہ میں نیچے کھڑا ہوں","intent":"make_call","contact":"عمر","app":"whatsapp","message":null,"language":"ur","needs_confirmation":true}
+{"text":"امی کو واٹس ایپ پر میسج بھیجو کہ دوائی لے لی ہے","intent":"send_message","contact":"امی","app":"whatsapp","message":"دوائی لے لی ہے","language":"ur","needs_confirmation":true}
+{"text":"ابو کو ایمو سے میسج کرو کہ پیسے مل گئے ہیں","intent":"send_message","contact":"ابو","app":"imo","message":"پیسے مل گئے ہیں","language":"ur","needs_confirmation":true}
+{"text":"علی کو کال کر دو","intent":"make_call","contact":"علی","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"علی کو میسج بھیجو کہ کتنے بجے آؤ گے","intent":"send_message","contact":"علی","app":"default","message":"کتنے بجے آؤ گے","language":"ur","needs_confirmation":true}
+{"text":"سعد کو فون ملا دو","intent":"make_call","contact":"سعد","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"احمد کو ایمو پر کال کرو","intent":"make_call","contact":"احمد","app":"imo","message":null,"language":"ur","needs_confirmation":true}
+{"text":"خالد کو ایس ایم ایس کرو کہ اوکے","intent":"send_message","contact":"خالد","app":"sms","message":"اوکے","language":"ur","needs_confirmation":true}
+{"text":"زین کو واٹس ایپ پر میسج کرو کہ لوکیشن بھیجو","intent":"send_message","contact":"زین","app":"whatsapp","message":"لوکیشن بھیجو","language":"ur","needs_confirmation":true}
+{"text":"فہد کو ایمو سے میسج بھیجو کہ آواز نہیں آ رہی","intent":"send_message","contact":"فہد","app":"imo","message":"آواز نہیں آ رہی","language":"ur","needs_confirmation":true}
+{"text":"مریم کو کال ملا دو","intent":"make_call","contact":"مریم","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"عائشہ کو ایس ایم ایس کر دو کہ اللہ حافظ","intent":"send_message","contact":"عائشہ","app":"sms","message":"اللہ حافظ","language":"ur","needs_confirmation":true}
+{"text":"بھائی کو واٹس ایپ کال کرو","intent":"make_call","contact":"بھائی","app":"whatsapp","message":null,"language":"ur","needs_confirmation":true}
+{"text":"بہن کو ایس ایم ایس بھیجو کہ کال کرو","intent":"send_message","contact":"بہن","app":"sms","message":"کال کرو","language":"ur","needs_confirmation":true}
+{"text":"دادا کو ایمو پر کال ملا دو","intent":"make_call","contact":"دادا","app":"imo","message":null,"language":"ur","needs_confirmation":true}
+{"text":"دادی کو کال کرو","intent":"make_call","contact":"دادی","app":"phone","message":null,"language":"ur","needs_confirmation":true}
+{"text":"شاہین میموری کھولو","intent":"open_app","contact":null,"app":"shaheen_memory","message":null,"language":"ur","needs_confirmation":false}
+{"text":"شاہین ایمپائر کی ویب سائٹ کھولو","intent":"open_app","contact":null,"app":"browser","message":"shaheen_empire","language":"ur","needs_confirmation":false}
+{"text":"تسبیح کاؤنٹر کھولو","intent":"open_app","contact":null,"app":"tasbeeh","message":null,"language":"ur","needs_confirmation":false}
+{"text":"قرآن ایپ کھولو","intent":"open_app","contact":null,"app":"quran","message":null,"language":"ur","needs_confirmation":false}
+{"text":"Umar ko imo se call mila do","intent":"make_call","contact":"Umar","app":"imo","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Umar ko message kar do ke kya haal hai, free ho kar call kar dena","intent":"send_message","contact":"Umar","app":"default","message":"kya haal hai, free ho kar call kar dena","language":"ur-Latn","needs_confirmation":true}
+{"text":"Umar ko WhatsApp par bolo main 10 minute mein aata hoon","intent":"send_message","contact":"Umar","app":"whatsapp","message":"main 10 minute mein aata hoon","language":"ur-Latn","needs_confirmation":true}
+{"text":"Ammi ko phone karo","intent":"make_call","contact":"Ammi","app":"phone","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Abbu ko WhatsApp par call karo","intent":"make_call","contact":"Abbu","app":"whatsapp","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Torch on kar do","intent":"toggle_setting","contact":null,"app":"torch","message":"on","language":"ur-Latn","needs_confirmation":false}
+{"text":"Torch off kar do","intent":"toggle_setting","contact":null,"app":"torch","message":"off","language":"ur-Latn","needs_confirmation":false}
+{"text":"Wi-Fi on kar do","intent":"toggle_setting","contact":null,"app":"wifi","message":"on","language":"ur-Latn","needs_confirmation":false}
+{"text":"Wi-Fi band kar do","intent":"toggle_setting","contact":null,"app":"wifi","message":"off","language":"ur-Latn","needs_confirmation":false}
+{"text":"Bluetooth on kar do","intent":"toggle_setting","contact":null,"app":"bluetooth","message":"on","language":"ur-Latn","needs_confirmation":false}
+{"text":"Bluetooth off kar do","intent":"toggle_setting","contact":null,"app":"bluetooth","message":"off","language":"ur-Latn","needs_confirmation":false}
+{"text":"Mobile data on kar do","intent":"toggle_setting","contact":null,"app":"mobile_data","message":"on","language":"ur-Latn","needs_confirmation":false}
+{"text":"Mobile data band kar do","intent":"toggle_setting","contact":null,"app":"mobile_data","message":"off","language":"ur-Latn","needs_confirmation":false}
+{"text":"Silent mode laga do","intent":"toggle_setting","contact":null,"app":"sound","message":"silent","language":"ur-Latn","needs_confirmation":false}
+{"text":"Vibrate mode laga do","intent":"toggle_setting","contact":null,"app":"sound","message":"vibrate","language":"ur-Latn","needs_confirmation":false}
+{"text":"Ring mode laga do","intent":"toggle_setting","contact":null,"app":"sound","message":"ring","language":"ur-Latn","needs_confirmation":false}
+{"text":"Aawaz tez kar do","intent":"toggle_setting","contact":null,"app":"volume","message":"up","language":"ur-Latn","needs_confirmation":false}
+{"text":"Aawaz kam kar do","intent":"toggle_setting","contact":null,"app":"volume","message":"down","language":"ur-Latn","needs_confirmation":false}
+{"text":"Aawaz mute kar do","intent":"toggle_setting","contact":null,"app":"volume","message":"mute","language":"ur-Latn","needs_confirmation":false}
+{"text":"Brightness barha do","intent":"toggle_setting","contact":null,"app":"brightness","message":"up","language":"ur-Latn","needs_confirmation":false}
+{"text":"Brightness kam kar do","intent":"toggle_setting","contact":null,"app":"brightness","message":"down","language":"ur-Latn","needs_confirmation":false}
+{"text":"Auto brightness on kar do","intent":"toggle_setting","contact":null,"app":"brightness","message":"auto","language":"ur-Latn","needs_confirmation":false}
+{"text":"Shaam 5 baje ka reminder laga do","intent":"set_reminder","contact":null,"app":"clock","message":"shaam 5 baje","language":"ur-Latn","needs_confirmation":false}
+{"text":"Subah 6 baje ka alarm laga do","intent":"set_reminder","contact":null,"app":"clock","message":"subah 6 baje","language":"ur-Latn","needs_confirmation":false}
+{"text":"5 minute ka timer laga do","intent":"set_reminder","contact":null,"app":"clock","message":"timer 5 minutes","language":"ur-Latn","needs_confirmation":false}
+{"text":"YouTube kholo","intent":"open_app","contact":null,"app":"youtube","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"WhatsApp kholo","intent":"open_app","contact":null,"app":"whatsapp","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"imo kholo","intent":"open_app","contact":null,"app":"imo","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Camera kholo","intent":"open_app","contact":null,"app":"camera","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Gallery kholo","intent":"open_app","contact":null,"app":"gallery","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Settings kholo","intent":"open_app","contact":null,"app":"settings","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Calculator kholo","intent":"open_app","contact":null,"app":"calculator","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Chrome kholo","intent":"open_app","contact":null,"app":"chrome","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Play Store kholo","intent":"open_app","contact":null,"app":"play_store","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"GitHub kholo","intent":"open_app","contact":null,"app":"github","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Shaheen Memory kholo","intent":"open_app","contact":null,"app":"shaheen_memory","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Ahmed ko SMS bhejo ke main pahunch gaya hoon","intent":"send_message","contact":"Ahmed","app":"sms","message":"main pahunch gaya hoon","language":"ur-Latn","needs_confirmation":true}
+{"text":"Saad ko WhatsApp message bhejo ke khana tayyar hai","intent":"send_message","contact":"Saad","app":"whatsapp","message":"khana tayyar hai","language":"ur-Latn","needs_confirmation":true}
+{"text":"Ali ko call kar do","intent":"make_call","contact":"Ali","app":"phone","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Ali ko imo se video call karo","intent":"make_call","contact":"Ali","app":"imo","message":"video","language":"ur-Latn","needs_confirmation":true}
+{"text":"Bilal ko message karo ke kal milenge","intent":"send_message","contact":"Bilal","app":"default","message":"kal milenge","language":"ur-Latn","needs_confirmation":true}
+{"text":"Khalid ko WhatsApp par bolo main raaste mein hoon","intent":"send_message","contact":"Khalid","app":"whatsapp","message":"main raaste mein hoon","language":"ur-Latn","needs_confirmation":true}
+{"text":"Ayesha ko SMS karo ke class shuru ho gayi hai","intent":"send_message","contact":"Ayesha","app":"sms","message":"class shuru ho gayi hai","language":"ur-Latn","needs_confirmation":true}
+{"text":"Zain ko imo par message bhejo ke file mil gayi hai","intent":"send_message","contact":"Zain","app":"imo","message":"file mil gayi hai","language":"ur-Latn","needs_confirmation":true}
+{"text":"Fahad ko call mila do","intent":"make_call","contact":"Fahad","app":"phone","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Maryam ko WhatsApp par message karo ke number save kar lena","intent":"send_message","contact":"Maryam","app":"whatsapp","message":"number save kar lena","language":"ur-Latn","needs_confirmation":true}
+{"text":"Dada ko imo se call karo","intent":"make_call","contact":"Dada","app":"imo","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Dadi ko call kar do","intent":"make_call","contact":"Dadi","app":"phone","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Screenshot le lo","intent":"toggle_setting","contact":null,"app":"screenshot","message":"capture","language":"ur-Latn","needs_confirmation":false}
+{"text":"Dark mode on kar do","intent":"toggle_setting","contact":null,"app":"dark_mode","message":"on","language":"ur-Latn","needs_confirmation":false}
+{"text":"Umar ko imo par video call kar do","intent":"make_call","contact":"Umar","app":"imo","message":"video","language":"ur-Latn","needs_confirmation":true}
+{"text":"Umar ko WhatsApp par call mila do","intent":"make_call","contact":"Umar","app":"whatsapp","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Umar ko message kar do ke main abhi masroof hoon","intent":"send_message","contact":"Umar","app":"default","message":"main abhi masroof hoon","language":"ur-Latn","needs_confirmation":true}
+{"text":"Ammi ko imo se call karo","intent":"make_call","contact":"Ammi","app":"imo","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Ammi ko message bhejo ke maine khana kha liya hai","intent":"send_message","contact":"Ammi","app":"default","message":"maine khana kha liya hai","language":"ur-Latn","needs_confirmation":true}
+{"text":"Abbu ko phone mila do","intent":"make_call","contact":"Abbu","app":"phone","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Abbu ko SMS karo ke gaari mein petrol dalwa liya hai","intent":"send_message","contact":"Abbu","app":"sms","message":"gaari mein petrol dalwa liya hai","language":"ur-Latn","needs_confirmation":true}
+{"text":"Saad ko call karo","intent":"make_call","contact":"Saad","app":"phone","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Saad ko imo par message bhejo ke file mil gayi hai","intent":"send_message","contact":"Saad","app":"imo","message":"file mil gayi hai","language":"ur-Latn","needs_confirmation":true}
+{"text":"Ahmed ko call mila do","intent":"make_call","contact":"Ahmed","app":"phone","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Ahmed ko WhatsApp par message karo ke kal milenge","intent":"send_message","contact":"Ahmed","app":"whatsapp","message":"kal milenge","language":"ur-Latn","needs_confirmation":true}
+{"text":"Screen recording on kar do","intent":"toggle_setting","contact":null,"app":"screen_recorder","message":"on","language":"ur-Latn","needs_confirmation":false}
+{"text":"Screen recording band kar do","intent":"toggle_setting","contact":null,"app":"screen_recorder","message":"off","language":"ur-Latn","needs_confirmation":false}
+{"text":"Do not disturb on kar do","intent":"toggle_setting","contact":null,"app":"dnd","message":"on","language":"ur-Latn","needs_confirmation":false}
+{"text":"Do not disturb band kar do","intent":"toggle_setting","contact":null,"app":"dnd","message":"off","language":"ur-Latn","needs_confirmation":false}
+{"text":"Auto rotate on kar do","intent":"toggle_setting","contact":null,"app":"auto_rotate","message":"on","language":"ur-Latn","needs_confirmation":false}
+{"text":"Auto rotate band kar do","intent":"toggle_setting","contact":null,"app":"auto_rotate","message":"off","language":"ur-Latn","needs_confirmation":false}
+{"text":"Location on kar do","intent":"toggle_setting","contact":null,"app":"location","message":"on","language":"ur-Latn","needs_confirmation":false}
+{"text":"Location band kar do","intent":"toggle_setting","contact":null,"app":"location","message":"off","language":"ur-Latn","needs_confirmation":false}
+{"text":"Power saving mode on kar do","intent":"toggle_setting","contact":null,"app":"battery_saver","message":"on","language":"ur-Latn","needs_confirmation":false}
+{"text":"Power saving mode band kar do","intent":"toggle_setting","contact":null,"app":"battery_saver","message":"off","language":"ur-Latn","needs_confirmation":false}
+{"text":"Kal 8 baje ka alarm laga do","intent":"set_reminder","contact":null,"app":"clock","message":"kal 8 baje","language":"ur-Latn","needs_confirmation":false}
+{"text":"Dopahar 1 baje namaz ka reminder laga do","intent":"set_reminder","contact":null,"app":"clock","message":"dopahar 1 baje namaz","language":"ur-Latn","needs_confirmation":false}
+{"text":"Aadhay ghantay baad ka reminder laga do","intent":"set_reminder","contact":null,"app":"clock","message":"30 minute baad","language":"ur-Latn","needs_confirmation":false}
+{"text":"Peer subah 9 baje ki yaad dehani laga do","intent":"set_reminder","contact":null,"app":"clock","message":"peer subah 9 baje","language":"ur-Latn","needs_confirmation":false}
+{"text":"Raat 10 baje dawai khane ka reminder laga do","intent":"set_reminder","contact":null,"app":"clock","message":"raat 10 baje dawai","language":"ur-Latn","needs_confirmation":false}
+{"text":"Jummah ko 2 baje ka reminder laga do","intent":"set_reminder","contact":null,"app":"clock","message":"jummah 2 baje","language":"ur-Latn","needs_confirmation":false}
+{"text":"File manager kholo","intent":"open_app","contact":null,"app":"files","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Amazon Appstore kholo","intent":"open_app","contact":null,"app":"amazon_appstore","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Notes app kholo","intent":"open_app","contact":null,"app":"notes","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Email kholo","intent":"open_app","contact":null,"app":"email","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Music player kholo","intent":"open_app","contact":null,"app":"music","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Phone dialer kholo","intent":"open_app","contact":null,"app":"phone","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Messages kholo","intent":"open_app","contact":null,"app":"messages","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Clock kholo","intent":"open_app","contact":null,"app":"clock","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Maps kholo","intent":"open_app","contact":null,"app":"maps","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Ghar ka rasta dikhao","intent":"open_app","contact":null,"app":"maps","message":"home","language":"ur-Latn","needs_confirmation":false}
+{"text":"Mausam ka haal batao","intent":"open_app","contact":null,"app":"weather","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Calendar kholo","intent":"open_app","contact":null,"app":"calendar","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Naya note banao","intent":"open_app","contact":null,"app":"notes","message":"new","language":"ur-Latn","needs_confirmation":false}
+{"text":"Voice recorder kholo","intent":"open_app","contact":null,"app":"recorder","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Recording shuru kar do","intent":"toggle_setting","contact":null,"app":"recorder","message":"start","language":"ur-Latn","needs_confirmation":false}
+{"text":"Recording rok do","intent":"toggle_setting","contact":null,"app":"recorder","message":"stop","language":"ur-Latn","needs_confirmation":false}
+{"text":"Downloads kholo","intent":"open_app","contact":null,"app":"files","message":"downloads","language":"ur-Latn","needs_confirmation":false}
+{"text":"Haaliya tasweerein dikhao","intent":"open_app","contact":null,"app":"gallery","message":"recent","language":"ur-Latn","needs_confirmation":false}
+{"text":"Browser mein naya tab kholo","intent":"open_app","contact":null,"app":"chrome","message":"new_tab","language":"ur-Latn","needs_confirmation":false}
+{"text":"History saaf kar do","intent":"open_app","contact":null,"app":"chrome","message":"clear_history","language":"ur-Latn","needs_confirmation":true}
+{"text":"YouTube Studio kholo","intent":"open_app","contact":null,"app":"yt_studio","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"TikTok kholo","intent":"open_app","contact":null,"app":"tiktok","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Instagram kholo","intent":"open_app","contact":null,"app":"instagram","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Facebook kholo","intent":"open_app","contact":null,"app":"facebook","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Telegram kholo","intent":"open_app","contact":null,"app":"telegram","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Snapchat kholo","intent":"open_app","contact":null,"app":"snapchat","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Radio chalao","intent":"open_app","contact":null,"app":"radio","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"FM kholo","intent":"open_app","contact":null,"app":"fm","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Simple mode on kar do","intent":"toggle_setting","contact":null,"app":"simple_mode","message":"on","language":"ur-Latn","needs_confirmation":false}
+{"text":"Bara font on kar do","intent":"toggle_setting","contact":null,"app":"accessibility","message":"large_font_on","language":"ur-Latn","needs_confirmation":false}
+{"text":"Screen reader on kar do","intent":"toggle_setting","contact":null,"app":"accessibility","message":"talkback_on","language":"ur-Latn","needs_confirmation":true}
+{"text":"Internet speed check karo","intent":"open_app","contact":null,"app":"browser","message":"speed_test","language":"ur-Latn","needs_confirmation":false}
+{"text":"Shaheen Empire ki website kholo","intent":"open_app","contact":null,"app":"browser","message":"shaheen_empire","language":"ur-Latn","needs_confirmation":false}
+{"text":"Tasbeeh counter kholo","intent":"open_app","contact":null,"app":"tasbeeh","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Quran app kholo","intent":"open_app","contact":null,"app":"quran","message":null,"language":"ur-Latn","needs_confirmation":false}
+{"text":"Phone lock kar do","intent":"toggle_setting","contact":null,"app":"lock_screen","message":"lock","language":"ur-Latn","needs_confirmation":false}
+{"text":"Phone restart kar do","intent":"toggle_setting","contact":null,"app":"power","message":"restart","language":"ur-Latn","needs_confirmation":true}
+{"text":"Phone band kar do","intent":"toggle_setting","contact":null,"app":"power","message":"shutdown","language":"ur-Latn","needs_confirmation":true}
+{"text":"Battery kitni hai batao","intent":"toggle_setting","contact":null,"app":"battery","message":"status","language":"ur-Latn","needs_confirmation":false}
+{"text":"Waqt kya hua hai","intent":"toggle_setting","contact":null,"app":"clock","message":"time","language":"ur-Latn","needs_confirmation":false}
+{"text":"Aaj ki tareekh kya hai","intent":"toggle_setting","contact":null,"app":"clock","message":"date","language":"ur-Latn","needs_confirmation":false}
+{"text":"Alarm band kar do","intent":"toggle_setting","contact":null,"app":"clock","message":"alarm_off","language":"ur-Latn","needs_confirmation":false}
+{"text":"Saare alarms dikhao","intent":"open_app","contact":null,"app":"clock","message":"alarms","language":"ur-Latn","needs_confirmation":false}
+{"text":"Missed calls dikhao","intent":"open_app","contact":null,"app":"phone","message":"missed_calls","language":"ur-Latn","needs_confirmation":false}
+{"text":"Aakhri number par call mila do","intent":"make_call","contact":"last_call","app":"phone","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Speaker on kar do","intent":"toggle_setting","contact":null,"app":"call_audio","message":"speaker_on","language":"ur-Latn","needs_confirmation":false}
+{"text":"Speaker band kar do","intent":"toggle_setting","contact":null,"app":"call_audio","message":"speaker_off","language":"ur-Latn","needs_confirmation":false}
+{"text":"Call kaat do","intent":"toggle_setting","contact":null,"app":"phone","message":"end_call","language":"ur-Latn","needs_confirmation":false}
+{"text":"Call utha lo","intent":"toggle_setting","contact":null,"app":"phone","message":"answer_call","language":"ur-Latn","needs_confirmation":false}
+{"text":"Naya contact save karo","intent":"open_app","contact":null,"app":"contacts","message":"add","language":"ur-Latn","needs_confirmation":false}
+{"text":"Umar ka number dhoondo","intent":"open_app","contact":"Umar","app":"contacts","message":"search","language":"ur-Latn","needs_confirmation":false}
+{"text":"WhatsApp par voice note bhejo","intent":"open_app","contact":null,"app":"whatsapp","message":"voice_note","language":"ur-Latn","needs_confirmation":false}
+{"text":"WhatsApp par aakhri message parho","intent":"open_app","contact":null,"app":"whatsapp","message":"read_last","language":"ur-Latn","needs_confirmation":false}
+{"text":"imo par aakhri chat kholo","intent":"open_app","contact":null,"app":"imo","message":"last_chat","language":"ur-Latn","needs_confirmation":false}
+{"text":"SMS parho","intent":"open_app","contact":null,"app":"sms","message":"read","language":"ur-Latn","needs_confirmation":false}
+{"text":"YouTube par search karo","intent":"open_app","contact":null,"app":"youtube","message":"search","language":"ur-Latn","needs_confirmation":false}
+{"text":"Gaana chalao","intent":"toggle_setting","contact":null,"app":"music","message":"play","language":"ur-Latn","needs_confirmation":false}
+{"text":"Gaana rok do","intent":"toggle_setting","contact":null,"app":"music","message":"pause","language":"ur-Latn","needs_confirmation":false}
+{"text":"Agla gaana chalao","intent":"toggle_setting","contact":null,"app":"music","message":"next","language":"ur-Latn","needs_confirmation":false}
+{"text":"Pichla gaana chalao","intent":"toggle_setting","contact":null,"app":"music","message":"previous","language":"ur-Latn","needs_confirmation":false}
+{"text":"Aawaz full kar do","intent":"toggle_setting","contact":null,"app":"volume","message":"max","language":"ur-Latn","needs_confirmation":false}
+{"text":"Aawaz aadhi kar do","intent":"toggle_setting","contact":null,"app":"volume","message":"50","language":"ur-Latn","needs_confirmation":false}
+{"text":"Ring volume tez kar do","intent":"toggle_setting","contact":null,"app":"ring_volume","message":"up","language":"ur-Latn","needs_confirmation":false}
+{"text":"Media volume kam kar do","intent":"toggle_setting","contact":null,"app":"media_volume","message":"down","language":"ur-Latn","needs_confirmation":false}
+{"text":"Brightness auto par kar do","intent":"toggle_setting","contact":null,"app":"brightness","message":"auto","language":"ur-Latn","needs_confirmation":false}
+{"text":"Brightness full kar do","intent":"toggle_setting","contact":null,"app":"brightness","message":"max","language":"ur-Latn","needs_confirmation":false}
+{"text":"Dark mode band kar do","intent":"toggle_setting","contact":null,"app":"dark_mode","message":"off","language":"ur-Latn","needs_confirmation":false}
+{"text":"Hotspot on kar do","intent":"toggle_setting","contact":null,"app":"hotspot","message":"on","language":"ur-Latn","needs_confirmation":false}
+{"text":"Hotspot band kar do","intent":"toggle_setting","contact":null,"app":"hotspot","message":"off","language":"ur-Latn","needs_confirmation":false}
+{"text":"NFC on kar do","intent":"toggle_setting","contact":null,"app":"nfc","message":"on","language":"ur-Latn","needs_confirmation":false}
+{"text":"NFC band kar do","intent":"toggle_setting","contact":null,"app":"nfc","message":"off","language":"ur-Latn","needs_confirmation":false}
+{"text":"Notification panel kholo","intent":"toggle_setting","contact":null,"app":"notifications","message":"open","language":"ur-Latn","needs_confirmation":false}
+{"text":"Notifications saaf kar do","intent":"toggle_setting","contact":null,"app":"notifications","message":"clear","language":"ur-Latn","needs_confirmation":false}
+{"text":"Quick settings kholo","intent":"toggle_setting","contact":null,"app":"quick_settings","message":"open","language":"ur-Latn","needs_confirmation":false}
+{"text":"Recent apps band kar do","intent":"toggle_setting","contact":null,"app":"recents","message":"clear_all","language":"ur-Latn","needs_confirmation":false}
+{"text":"Wi-Fi settings kholo","intent":"open_app","contact":null,"app":"settings","message":"wifi","language":"ur-Latn","needs_confirmation":false}
+{"text":"Bluetooth settings kholo","intent":"open_app","contact":null,"app":"settings","message":"bluetooth","language":"ur-Latn","needs_confirmation":false}
+{"text":"Battery settings kholo","intent":"open_app","contact":null,"app":"settings","message":"battery","language":"ur-Latn","needs_confirmation":false}
+{"text":"Storage dikhao","intent":"open_app","contact":null,"app":"settings","message":"storage","language":"ur-Latn","needs_confirmation":false}
+{"text":"App manager kholo","intent":"open_app","contact":null,"app":"settings","message":"apps","language":"ur-Latn","needs_confirmation":false}
+{"text":"Camera front par karo","intent":"toggle_setting","contact":null,"app":"camera","message":"front","language":"ur-Latn","needs_confirmation":false}
+{"text":"Video recording shuru karo","intent":"toggle_setting","contact":null,"app":"camera","message":"record_video","language":"ur-Latn","needs_confirmation":false}
+{"text":"Photo kheecho","intent":"toggle_setting","contact":null,"app":"camera","message":"take_photo","language":"ur-Latn","needs_confirmation":false}
+{"text":"Flash on kar do","intent":"toggle_setting","contact":null,"app":"camera","message":"flash_on","language":"ur-Latn","needs_confirmation":false}
+{"text":"Flash band kar do","intent":"toggle_setting","contact":null,"app":"camera","message":"flash_off","language":"ur-Latn","needs_confirmation":false}
+{"text":"Umar ko message kar do ke main ghar pahunch gaya hoon","intent":"send_message","contact":"Umar","app":"default","message":"main ghar pahunch gaya hoon","language":"ur-Latn","needs_confirmation":true}
+{"text":"Umar ko WhatsApp par call karo ke main neeche khara hoon","intent":"make_call","contact":"Umar","app":"whatsapp","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Ammi ko WhatsApp par message bhejo ke dawai le li hai","intent":"send_message","contact":"Ammi","app":"whatsapp","message":"dawai le li hai","language":"ur-Latn","needs_confirmation":true}
+{"text":"Abbu ko imo se message karo ke paise mil gaye hain","intent":"send_message","contact":"Abbu","app":"imo","message":"paise mil gaye hain","language":"ur-Latn","needs_confirmation":true}
+{"text":"Ali ko message bhejo ke kitne baje aaoge","intent":"send_message","contact":"Ali","app":"default","message":"kitne baje aaoge","language":"ur-Latn","needs_confirmation":true}
+{"text":"Saad ko phone mila do","intent":"make_call","contact":"Saad","app":"phone","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Ahmed ko imo par call karo","intent":"make_call","contact":"Ahmed","app":"imo","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Khalid ko SMS karo ke okay","intent":"send_message","contact":"Khalid","app":"sms","message":"okay","language":"ur-Latn","needs_confirmation":true}
+{"text":"Zain ko WhatsApp par message karo ke location bhejo","intent":"send_message","contact":"Zain","app":"whatsapp","message":"location bhejo","language":"ur-Latn","needs_confirmation":true}
+{"text":"Fahad ko imo se message bhejo ke aawaz nahi aa rahi","intent":"send_message","contact":"Fahad","app":"imo","message":"aawaz nahi aa rahi","language":"ur-Latn","needs_confirmation":true}
+{"text":"Maryam ko call mila do","intent":"make_call","contact":"Maryam","app":"phone","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Ayesha ko SMS kar do ke Allah Hafiz","intent":"send_message","contact":"Ayesha","app":"sms","message":"Allah Hafiz","language":"ur-Latn","needs_confirmation":true}
+{"text":"Bhai ko WhatsApp call karo","intent":"make_call","contact":"Bhai","app":"whatsapp","message":null,"language":"ur-Latn","needs_confirmation":true}
+{"text":"Behan ko SMS bhejo ke call karo","intent":"send_message","contact":"Behan","app":"sms","message":"call karo","language":"ur-Latn","needs_confirmation":true}
+{"text":"Dada ko imo par call mila do","intent":"make_call","contact":"Dada","app":"imo","message":null,"language":"ur-Latn","needs_confirmation"
+{"text":"Call Umar on imo","intent":"make_call","contact":"Umar","app":"imo","message":null,"language":"en","needs_confirmation":true}
+{"text":"Text Umar that I am free, call me when you can","intent":"send_message","contact":"Umar","app":"default","message":"I am free, call me when you can","language":"en","needs_confirmation":true}
+{"text":"Send Umar a WhatsApp message saying I will be there in 10 minutes","intent":"send_message","contact":"Umar","app":"whatsapp","message":"I will be there in 10 minutes","language":"en","needs_confirmation":true}
+{"text":"Call Mom","intent":"make_call","contact":"Mom","app":"phone","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Dad on WhatsApp","intent":"make_call","contact":"Dad","app":"whatsapp","message":null,"language":"en","needs_confirmation":true}
+{"text":"Turn on the flashlight","intent":"toggle_setting","contact":null,"app":"torch","message":"on","language":"en","needs_confirmation":false}
+{"text":"Turn off the flashlight","intent":"toggle_setting","contact":null,"app":"torch","message":"off","language":"en","needs_confirmation":false}
+{"text":"Turn on Wi-Fi","intent":"toggle_setting","contact":null,"app":"wifi","message":"on","language":"en","needs_confirmation":false}
+{"text":"Turn off Wi-Fi","intent":"toggle_setting","contact":null,"app":"wifi","message":"off","language":"en","needs_confirmation":false}
+{"text":"Turn on Bluetooth","intent":"toggle_setting","contact":null,"app":"bluetooth","message":"on","language":"en","needs_confirmation":false}
+{"text":"Turn off Bluetooth","intent":"toggle_setting","contact":null,"app":"bluetooth","message":"off","language":"en","needs_confirmation":false}
+{"text":"Turn on mobile data","intent":"toggle_setting","contact":null,"app":"mobile_data","message":"on","language":"en","needs_confirmation":false}
+{"text":"Turn off mobile data","intent":"toggle_setting","contact":null,"app":"mobile_data","message":"off","language":"en","needs_confirmation":false}
+{"text":"Set phone to silent mode","intent":"toggle_setting","contact":null,"app":"sound","message":"silent","language":"en","needs_confirmation":false}
+{"text":"Set phone to vibrate mode","intent":"toggle_setting","contact":null,"app":"sound","message":"vibrate","language":"en","needs_confirmation":false}
+{"text":"Set phone to ring mode","intent":"toggle_setting","contact":null,"app":"sound","message":"ring","language":"en","needs_confirmation":false}
+{"text":"Turn up the volume","intent":"toggle_setting","contact":null,"app":"volume","message":"up","language":"en","needs_confirmation":false}
+{"text":"Turn down the volume","intent":"toggle_setting","contact":null,"app":"volume","message":"down","language":"en","needs_confirmation":false}
+{"text":"Mute the volume","intent":"toggle_setting","contact":null,"app":"volume","message":"mute","language":"en","needs_confirmation":false}
+{"text":"Max out the volume","intent":"toggle_setting","contact":null,"app":"volume","message":"max","language":"en","needs_confirmation":false}
+{"text":"Increase brightness","intent":"toggle_setting","contact":null,"app":"brightness","message":"up","language":"en","needs_confirmation":false}
+{"text":"Decrease brightness","intent":"toggle_setting","contact":null,"app":"brightness","message":"down","language":"en","needs_confirmation":false}
+{"text":"Enable auto brightness","intent":"toggle_setting","contact":null,"app":"brightness","message":"auto","language":"en","needs_confirmation":false}
+{"text":"Set brightness to maximum","intent":"toggle_setting","contact":null,"app":"brightness","message":"max","language":"en","needs_confirmation":false}
+{"text":"Set a reminder for 5 PM","intent":"set_reminder","contact":null,"app":"clock","message":"5 PM","language":"en","needs_confirmation":false}
+{"text":"Set an alarm for 6 AM","intent":"set_reminder","contact":null,"app":"clock","message":"6 AM","language":"en","needs_confirmation":false}
+{"text":"Set a 5 minute timer","intent":"set_reminder","contact":null,"app":"clock","message":"timer 5 minutes","language":"en","needs_confirmation":false}
+{"text":"Set an alarm for 8 AM tomorrow","intent":"set_reminder","contact":null,"app":"clock","message":"tomorrow 8 AM","language":"en","needs_confirmation":false}
+{"text":"Remind me to take medicine at 10 PM","intent":"set_reminder","contact":null,"app":"clock","message":"10 PM take medicine","language":"en","needs_confirmation":false}
+{"text":"Open YouTube","intent":"open_app","contact":null,"app":"youtube","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open WhatsApp","intent":"open_app","contact":null,"app":"whatsapp","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open imo","intent":"open_app","contact":null,"app":"imo","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Camera","intent":"open_app","contact":null,"app":"camera","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Gallery","intent":"open_app","contact":null,"app":"gallery","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Settings","intent":"open_app","contact":null,"app":"settings","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Calculator","intent":"open_app","contact":null,"app":"calculator","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Chrome","intent":"open_app","contact":null,"app":"chrome","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Play Store","intent":"open_app","contact":null,"app":"play_store","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Amazon Appstore","intent":"open_app","contact":null,"app":"amazon_appstore","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open GitHub","intent":"open_app","contact":null,"app":"github","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Shaheen Memory","intent":"open_app","contact":null,"app":"shaheen_memory","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Phone dialer","intent":"open_app","contact":null,"app":"phone","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Messages","intent":"open_app","contact":null,"app":"messages","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Clock","intent":"open_app","contact":null,"app":"clock","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Maps","intent":"open_app","contact":null,"app":"maps","message":null,"language":"en","needs_confirmation":false}
+{"text":"Show directions home","intent":"open_app","contact":null,"app":"maps","message":"home","language":"en","needs_confirmation":false}
+{"text":"Check the weather","intent":"open_app","contact":null,"app":"weather","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Calendar","intent":"open_app","contact":null,"app":"calendar","message":null,"language":"en","needs_confirmation":false}
+{"text":"Create a new note","intent":"open_app","contact":null,"app":"notes","message":"new","language":"en","needs_confirmation":false}
+{"text":"Open Voice Recorder","intent":"open_app","contact":null,"app":"recorder","message":null,"language":"en","needs_confirmation":false}
+{"text":"Start recording","intent":"toggle_setting","contact":null,"app":"recorder","message":"start","language":"en","needs_confirmation":false}
+{"text":"Stop recording","intent":"toggle_setting","contact":null,"app":"recorder","message":"stop","language":"en","needs_confirmation":false}
+{"text":"Open Downloads","intent":"open_app","contact":null,"app":"files","message":"downloads","language":"en","needs_confirmation":false}
+{"text":"Show recent photos","intent":"open_app","contact":null,"app":"gallery","message":"recent","language":"en","needs_confirmation":false}
+{"text":"Open a new browser tab","intent":"open_app","contact":null,"app":"chrome","message":"new_tab","language":"en","needs_confirmation":false}
+{"text":"Clear browser history","intent":"open_app","contact":null,"app":"chrome","message":"clear_history","language":"en","needs_confirmation":true}
+{"text":"Open YouTube Studio","intent":"open_app","contact":null,"app":"yt_studio","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open TikTok","intent":"open_app","contact":null,"app":"tiktok","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Instagram","intent":"open_app","contact":null,"app":"instagram","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Facebook","intent":"open_app","contact":null,"app":"facebook","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Telegram","intent":"open_app","contact":null,"app":"telegram","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Snapchat","intent":"open_app","contact":null,"app":"snapchat","message":null,"language":"en","needs_confirmation":false}
+{"text":"Turn on dark mode","intent":"toggle_setting","contact":null,"app":"dark_mode","message":"on","language":"en","needs_confirmation":false}
+{"text":"Turn off dark mode","intent":"toggle_setting","contact":null,"app":"dark_mode","message":"off","language":"en","needs_confirmation":false}
+{"text":"Turn on hotspot","intent":"toggle_setting","contact":null,"app":"hotspot","message":"on","language":"en","needs_confirmation":false}
+{"text":"Turn off hotspot","intent":"toggle_setting","contact":null,"app":"hotspot","message":"off","language":"en","needs_confirmation":false}
+{"text":"Turn on airplane mode","intent":"toggle_setting","contact":null,"app":"airplane_mode","message":"on","language":"en","needs_confirmation":false}
+{"text":"Turn off airplane mode","intent":"toggle_setting","contact":null,"app":"airplane_mode","message":"off","language":"en","needs_confirmation":false}
+{"text":"Turn on Do Not Disturb","intent":"toggle_setting","contact":null,"app":"dnd","message":"on","language":"en","needs_confirmation":false}
+{"text":"Turn off Do Not Disturb","intent":"toggle_setting","contact":null,"app":"dnd","message":"off","language":"en","needs_confirmation":false}
+{"text":"Turn on battery saver","intent":"toggle_setting","contact":null,"app":"battery_saver","message":"on","language":"en","needs_confirmation":false}
+{"text":"Turn off battery saver","intent":"toggle_setting","contact":null,"app":"battery_saver","message":"off","language":"en","needs_confirmation":false}
+{"text":"Enable auto rotate","intent":"toggle_setting","contact":null,"app":"auto_rotate","message":"on","language":"en","needs_confirmation":false}
+{"text":"Disable auto rotate","intent":"toggle_setting","contact":null,"app":"auto_rotate","message":"off","language":"en","needs_confirmation":false}
+{"text":"Turn on location","intent":"toggle_setting","contact":null,"app":"location","message":"on","language":"en","needs_confirmation":false}
+{"text":"Turn off location","intent":"toggle_setting","contact":null,"app":"location","message":"off","language":"en","needs_confirmation":false}
+{"text":"Take a screenshot","intent":"toggle_setting","contact":null,"app":"screenshot","message":"capture","language":"en","needs_confirmation":false}
+{"text":"Lock the phone","intent":"toggle_setting","contact":null,"app":"lock_screen","message":"lock","language":"en","needs_confirmation":false}
+{"text":"Restart the phone","intent":"toggle_setting","contact":null,"app":"power","message":"restart","language":"en","needs_confirmation":true}
+{"text":"Shut down the phone","intent":"toggle_setting","contact":null,"app":"power","message":"shutdown","language":"en","needs_confirmation":true}
+{"text":"What is the battery level","intent":"toggle_setting","contact":null,"app":"battery","message":"status","language":"en","needs_confirmation":false}
+{"text":"What time is it","intent":"toggle_setting","contact":null,"app":"clock","message":"time","language":"en","needs_confirmation":false}
+{"text":"What is today's date","intent":"toggle_setting","contact":null,"app":"clock","message":"date","language":"en","needs_confirmation":false}
+{"text":"Turn off the alarm","intent":"toggle_setting","contact":null,"app":"clock","message":"alarm_off","language":"en","needs_confirmation":false}
+{"text":"Show missed calls","intent":"open_app","contact":null,"app":"phone","message":"missed_calls","language":"en","needs_confirmation":false}
+{"text":"Redial the last number","intent":"make_call","contact":"last_call","app":"phone","message":null,"language":"en","needs_confirmation":true}
+{"text":"Turn on speakerphone","intent":"toggle_setting","contact":null,"app":"call_audio","message":"speaker_on","language":"en","needs_confirmation":false}
+{"text":"Turn off speakerphone","intent":"toggle_setting","contact":null,"app":"call_audio","message":"speaker_off","language":"en","needs_confirmation":false}
+{"text":"End the call","intent":"toggle_setting","contact":null,"app":"phone","message":"end_call","language":"en","needs_confirmation":false}
+{"text":"Answer the call","intent":"toggle_setting","contact":null,"app":"phone","message":"answer_call","language":"en","needs_confirmation":false}
+{"text":"Send Ahmed an SMS saying I arrived","intent":"send_message","contact":"Ahmed","app":"sms","message":"I arrived","language":"en","needs_confirmation":true}
+{"text":"Video call Umar on imo","intent":"make_call","contact":"Umar","app":"imo","message":"video","language":"en","needs_confirmation":true}
+{"text":"Call Ali on WhatsApp","intent":"make_call","contact":"Ali","app":"whatsapp","message":null,"language":"en","needs_confirmation":true}
+{"text":"Message Saad on imo that I got the file","intent":"send_message","contact":"Saad","app":"imo","message":"I got the file","language":"en","needs_confirmation":true}
+{"text":"Play music","intent":"toggle_setting","contact":null,"app":"music","message":"play","language":"en","needs_confirmation":false}
+{"text":"Pause music","intent":"toggle_setting","contact":null,"app":"music","message":"pause","language":"en","needs_confirmation":false}
+{"text":"Next song","intent":"toggle_setting","contact":null,"app":"music","message":"next","language":"en","needs_confirmation":false}
+{"text":"Previous song","intent":"toggle_setting","contact":null,"app":"music","message":"previous","language":"en","needs_confirmation":false}
+{"text":"Open Wi-Fi settings","intent":"open_app","contact":null,"app":"settings","message":"wifi","language":"en","needs_confirmation":false}
+{"text":"Open battery settings","intent":"open_app","contact":null,"app":"settings","message":"battery","language":"en","needs_confirmation":false}
+{"text":"Call Bilal on phone","intent":"make_call","contact":"Bilal","app":"phone","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Khalid on imo","intent":"make_call","contact":"Khalid","app":"imo","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Ayesha on WhatsApp","intent":"make_call","contact":"Ayesha","app":"whatsapp","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Zain on imo","intent":"make_call","contact":"Zain","app":"imo","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Fahad","intent":"make_call","contact":"Fahad","app":"phone","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Maryam on imo","intent":"make_call","contact":"Maryam","app":"imo","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Grandpa on imo","intent":"make_call","contact":"Grandpa","app":"imo","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Grandma","intent":"make_call","contact":"Grandma","app":"phone","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Doctor","intent":"make_call","contact":"Doctor","app":"phone","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Teacher","intent":"make_call","contact":"Teacher","app":"phone","message":null,"language":"en","needs_confirmation":true}
+{"text":"Text Mom that I ate dinner","intent":"send_message","contact":"Mom","app":"default","message":"I ate dinner","language":"en","needs_confirmation":true}
+{"text":"Text Dad that I refueled the car","intent":"send_message","contact":"Dad","app":"sms","message":"I refueled the car","language":"en","needs_confirmation":true}
+{"text":"Text Saad on WhatsApp that food is ready","intent":"send_message","contact":"Saad","app":"whatsapp","message":"food is ready","language":"en","needs_confirmation":true}
+{"text":"Text Ahmed on WhatsApp that we will meet tomorrow","intent":"send_message","contact":"Ahmed","app":"whatsapp","message":"we will meet tomorrow","language":"en","needs_confirmation":true}
+{"text":"Text Bilal that see you tomorrow","intent":"send_message","contact":"Bilal","app":"default","message":"see you tomorrow","language":"en","needs_confirmation":true}
+{"text":"Text Khalid on WhatsApp that I am on the way","intent":"send_message","contact":"Khalid","app":"whatsapp","message":"I am on the way","language":"en","needs_confirmation":true}
+{"text":"Text Ayesha an SMS that class started","intent":"send_message","contact":"Ayesha","app":"sms","message":"class started","language":"en","needs_confirmation":true}
+{"text":"Text Zain on imo that I received the file","intent":"send_message","contact":"Zain","app":"imo","message":"I received the file","language":"en","needs_confirmation":true}
+{"text":"Text Fahad that I am busy right now","intent":"send_message","contact":"Fahad","app":"default","message":"I am busy right now","language":"en","needs_confirmation":true}
+{"text":"Text Maryam on WhatsApp to save the number","intent":"send_message","contact":"Maryam","app":"whatsapp","message":"save the number","language":"en","needs_confirmation":true}
+{"text":"Text Umar that I reached home","intent":"send_message","contact":"Umar","app":"default","message":"I reached home","language":"en","needs_confirmation":true}
+{"text":"Text Umar on WhatsApp that I am waiting downstairs","intent":"send_message","contact":"Umar","app":"whatsapp","message":"I am waiting downstairs","language":"en","needs_confirmation":true}
+{"text":"Text Mom on WhatsApp that I took my medicine","intent":"send_message","contact":"Mom","app":"whatsapp","message":"I took my medicine","language":"en","needs_confirmation":true}
+{"text":"Text Dad on imo that I got the money","intent":"send_message","contact":"Dad","app":"imo","message":"I got the money","language":"en","needs_confirmation":true}
+{"text":"Text Ali what time are you coming","intent":"send_message","contact":"Ali","app":"default","message":"what time are you coming","language":"en","needs_confirmation":true}
+{"text":"Text Khalid an SMS saying okay","intent":"send_message","contact":"Khalid","app":"sms","message":"okay","language":"en","needs_confirmation":true}
+{"text":"Text Zain on WhatsApp to send location","intent":"send_message","contact":"Zain","app":"whatsapp","message":"send location","language":"en","needs_confirmation":true}
+{"text":"Text Fahad on imo that audio is not clear","intent":"send_message","contact":"Fahad","app":"imo","message":"audio is not clear","language":"en","needs_confirmation":true}
+{"text":"Text Ayesha an SMS saying goodbye","intent":"send_message","contact":"Ayesha","app":"sms","message":"goodbye","language":"en","needs_confirmation":true}
+{"text":"Text Brother an SMS to call me","intent":"send_message","contact":"Brother","app":"sms","message":"call me","language":"en","needs_confirmation":true}
+{"text":"Text Sister that please call back","intent":"send_message","contact":"Sister","app":"default","message":"please call back","language":"en","needs_confirmation":true}
+{"text":"Text Grandpa that keep us in your prayers","intent":"send_message","contact":"Grandpa","app":"default","message":"keep us in your prayers","language":"en","needs_confirmation":true}
+{"text":"Text Grandma on WhatsApp that everything is fine","intent":"send_message","contact":"Grandma","app":"whatsapp","message":"everything is fine","language":"en","needs_confirmation":true}
+{"text":"Text Doctor an SMS to confirm appointment","intent":"send_message","contact":"Doctor","app":"sms","message":"confirm appointment","language":"en","needs_confirmation":true}
+{"text":"Text Teacher an SMS that I cannot come today","intent":"send_message","contact":"Teacher","app":"sms","message":"I cannot come today","language":"en","needs_confirmation":true}
+{"text":"Text Umar on imo that I am leaving now","intent":"send_message","contact":"Umar","app":"imo","message":"I am leaving now","language":"en","needs_confirmation":true}
+{"text":"Text Mom an SMS that I am coming home","intent":"send_message","contact":"Mom","app":"sms","message":"I am coming home","language":"en","needs_confirmation":true}
+{"text":"Text Ali on WhatsApp what is the plan","intent":"send_message","contact":"Ali","app":"whatsapp","message":"what is the plan","language":"en","needs_confirmation":true}
+{"text":"Text Ayesha on WhatsApp that call me later","intent":"send_message","contact":"Ayesha","app":"whatsapp","message":"call me later","language":"en","needs_confirmation":true}
+{"text":"Text Zain an SMS to pick up the call","intent":"send_message","contact":"Zain","app":"sms","message":"pick up the call","language":"en","needs_confirmation":true}
+{"text":"Text Fahad on WhatsApp are you okay","intent":"send_message","contact":"Fahad","app":"whatsapp","message":"are you okay","language":"en","needs_confirmation":true}
+{"text":"Text Maryam on imo thank you","intent":"send_message","contact":"Maryam","app":"imo","message":"thank you","language":"en","needs_confirmation":true}
+{"text":"Text Umar on WhatsApp we will talk after prayer","intent":"send_message","contact":"Umar","app":"whatsapp","message":"we will talk after prayer","language":"en","needs_confirmation":true}
+{"text":"Text Dad that all is well","intent":"send_message","contact":"Dad","app":"default","message":"all is well","language":"en","needs_confirmation":true}
+{"text":"Text Ali on imo did you watch the video","intent":"send_message","contact":"Ali","app":"imo","message":"did you watch the video","language":"en","needs_confirmation":true}
+{"text":"Text Khalid on imo when will you arrive","intent":"send_message","contact":"Khalid","app":"imo","message":"when will you arrive","language":"en","needs_confirmation":true}
+{"text":"Text Maryam an SMS that number is saved","intent":"send_message","contact":"Maryam","app":"sms","message":"number is saved","language":"en","needs_confirmation":true}
+{"text":"Text Brother that serve dinner","intent":"send_message","contact":"Brother","app":"default","message":"serve dinner","language":"en","needs_confirmation":true}
+{"text":"Text Umar an SMS to hurry up","intent":"send_message","contact":"Umar","app":"sms","message":"hurry up","language":"en","needs_confirmation":true}
+{"text":"Text Dad an SMS that I am at the shop","intent":"send_message","contact":"Dad","app":"sms","message":"I am at the shop","language":"en","needs_confirmation":true}
+{"text":"Text Bilal an SMS saying okay done","intent":"send_message","contact":"Bilal","app":"sms","message":"okay done","language":"en","needs_confirmation":true}
+{"text":"Open Bluetooth settings","intent":"open_app","contact":null,"app":"settings","message":"bluetooth","language":"en","needs_confirmation":false}
+{"text":"Show storage settings","intent":"open_app","contact":null,"app":"settings","message":"storage","language":"en","needs_confirmation":false}
+{"text":"Open app manager","intent":"open_app","contact":null,"app":"settings","message":"apps","language":"en","needs_confirmation":false}
+{"text":"Switch camera to front","intent":"toggle_setting","contact":null,"app":"camera","message":"front","language":"en","needs_confirmation":false}
+{"text":"Start video recording","intent":"toggle_setting","contact":null,"app":"camera","message":"record_video","language":"en","needs_confirmation":false}
+{"text":"Take a photo","intent":"toggle_setting","contact":null,"app":"camera","message":"take_photo","language":"en","needs_confirmation":false}
+{"text":"Turn on camera flash","intent":"toggle_setting","contact":null,"app":"camera","message":"flash_on","language":"en","needs_confirmation":false}
+{"text":"Turn off camera flash","intent":"toggle_setting","contact":null,"app":"camera","message":"flash_off","language":"en","needs_confirmation":false}
+{"text":"Open notification panel","intent":"toggle_setting","contact":null,"app":"notifications","message":"open","language":"en","needs_confirmation":false}
+{"text":"Clear notifications","intent":"toggle_setting","contact":null,"app":"notifications","message":"clear","language":"en","needs_confirmation":false}
+{"text":"Open quick settings","intent":"toggle_setting","contact":null,"app":"quick_settings","message":"open","language":"en","needs_confirmation":false}
+{"text":"Close recent apps","intent":"toggle_setting","contact":null,"app":"recents","message":"clear_all","language":"en","needs_confirmation":false}
+{"text":"Set volume to half","intent":"toggle_setting","contact":null,"app":"volume","message":"50","language":"en","needs_confirmation":false}
+{"text":"Turn up ring volume","intent":"toggle_setting","contact":null,"app":"ring_volume","message":"up","language":"en","needs_confirmation":false}
+{"text":"Turn down media volume","intent":"toggle_setting","contact":null,"app":"media_volume","message":"down","language":"en","needs_confirmation":false}
+{"text":"Enable screen recording","intent":"toggle_setting","contact":null,"app":"screen_recorder","message":"on","language":"en","needs_confirmation":false}
+{"text":"Disable screen recording","intent":"toggle_setting","contact":null,"app":"screen_recorder","message":"off","language":"en","needs_confirmation":false}
+{"text":"Show all alarms","intent":"open_app","contact":null,"app":"clock","message":"alarms","language":"en","needs_confirmation":false}
+{"text":"Save a new contact","intent":"open_app","contact":null,"app":"contacts","message":"add","language":"en","needs_confirmation":false}
+{"text":"Find Umar's number","intent":"open_app","contact":"Umar","app":"contacts","message":"search","language":"en","needs_confirmation":false}
+{"text":"Send a voice note on WhatsApp","intent":"open_app","contact":null,"app":"whatsapp","message":"voice_note","language":"en","needs_confirmation":false}
+{"text":"Read last WhatsApp message","intent":"open_app","contact":null,"app":"whatsapp","message":"read_last","language":"en","needs_confirmation":false}
+{"text":"Open last chat on imo","intent":"open_app","contact":null,"app":"imo","message":"last_chat","language":"en","needs_confirmation":false}
+{"text":"Read latest SMS","intent":"open_app","contact":null,"app":"sms","message":"read","language":"en","needs_confirmation":false}
+{"text":"Search on YouTube","intent":"open_app","contact":null,"app":"youtube","message":"search","language":"en","needs_confirmation":false}
+{"text":"Open radio","intent":"open_app","contact":null,"app":"radio","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open FM radio","intent":"open_app","contact":null,"app":"fm","message":null,"language":"en","needs_confirmation":false}
+{"text":"Turn on simple mode","intent":"toggle_setting","contact":null,"app":"simple_mode","message":"on","language":"en","needs_confirmation":false}
+{"text":"Turn on large font","intent":"toggle_setting","contact":null,"app":"accessibility","message":"large_font_on","language":"en","needs_confirmation":false}
+{"text":"Turn on screen reader","intent":"toggle_setting","contact":null,"app":"accessibility","message":"talkback_on","language":"en","needs_confirmation":true}
+{"text":"Check internet speed","intent":"open_app","contact":null,"app":"browser","message":"speed_test","language":"en","needs_confirmation":false}
+{"text":"Open Shaheen Empire website","intent":"open_app","contact":null,"app":"browser","message":"shaheen_empire","language":"en","needs_confirmation":false}
+{"text":"Open tasbeeh counter","intent":"open_app","contact":null,"app":"tasbeeh","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Quran app","intent":"open_app","contact":null,"app":"quran","message":null,"language":"en","needs_confirmation":false}
+{"text":"Set a reminder for 1 PM prayer","intent":"set_reminder","contact":null,"app":"clock","message":"1 PM prayer","language":"en","needs_confirmation":false}
+{"text":"Set a reminder in 30 minutes","intent":"set_reminder","contact":null,"app":"clock","message":"30 minutes","language":"en","needs_confirmation":false}
+{"text":"Remind me Monday at 9 AM","intent":"set_reminder","contact":null,"app":"clock","message":"Monday 9 AM","language":"en","needs_confirmation":false}
+{"text":"Set an alarm for Friday 2 PM","intent":"set_reminder","contact":null,"app":"clock","message":"Friday 2 PM","language":"en","needs_confirmation":false}
+{"text":"Call Umar again","intent":"make_call","contact":"Umar","app":"phone","message":null,"language":"en","needs_confirmation":true}
+{"text":"Video call Ali on imo","intent":"make_call","contact":"Ali","app":"imo","message":"video","language":"en","needs_confirmation":true}
+{"text":"Call Dad on imo","intent":"make_call","contact":"Dad","app":"imo","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Mom on imo","intent":"make_call","contact":"Mom","app":"imo","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Saad on WhatsApp","intent":"make_call","contact":"Saad","app":"whatsapp","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Ahmed on imo","intent":"make_call","contact":"Ahmed","app":"imo","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Bilal on WhatsApp","intent":"make_call","contact":"Bilal","app":"whatsapp","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Khalid on WhatsApp","intent":"make_call","contact":"Khalid","app":"whatsapp","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Zain on WhatsApp","intent":"make_call","contact":"Zain","app":"whatsapp","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Fahad on imo","intent":"make_call","contact":"Fahad","app":"imo","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Maryam on WhatsApp","intent":"make_call","contact":"Maryam","app":"whatsapp","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Brother on imo","intent":"make_call","contact":"Brother","app":"imo","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Sister on WhatsApp","intent":"make_call","contact":"Sister","app":"whatsapp","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Grandpa on WhatsApp","intent":"make_call","contact":"Grandpa","app":"whatsapp","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Grandma on imo","intent":"make_call","contact":"Grandma","app":"imo","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Doctor on WhatsApp","intent":"make_call","contact":"Doctor","app":"whatsapp","message":null,"language":"en","needs_confirmation":true}
+{"text":"Call Teacher on imo","intent":"make_call","contact":"Teacher","app":"imo","message":null,"language":"en","needs_confirmation":true}
+{"text":"Text Umar that call me when free","intent":"send_message","contact":"Umar","app":"default","message":"call me when free","language":"en","needs_confirmation":true}
+{"text":"Text Ali that I am outside","intent":"send_message","contact":"Ali","app":"default","message":"I am outside","language":"en","needs_confirmation":true}
+{"text":"Text Mom that I reached safely","intent":"send_message","contact":"Mom","app":"default","message":"I reached safely","language":"en","needs_confirmation":true}
+{"text":"Text Dad that shop is open","intent":"send_message","contact":"Dad","app":"default","message":"shop is open","language":"en","needs_confirmation":true}
+{"text":"Text Saad that please check imo","intent":"send_message","contact":"Saad","app":"imo","message":"please check imo","language":"en","needs_confirmation":true}
+{"text":"Text Ahmed that sending the photo","intent":"send_message","contact":"Ahmed","app":"whatsapp","message":"sending the photo","language":"en","needs_confirmation":true}
+{"text":"Text Bilal that battery is low","intent":"send_message","contact":"Bilal","app":"sms","message":"battery is low","language":"en","needs_confirmation":true}
+{"text":"Text Khalid that no network here","intent":"send_message","contact":"Khalid","app":"sms","message":"no network here","language":"en","needs_confirmation":true}
+{"text":"Text Ayesha that check your email","intent":"send_message","contact":"Ayesha","app":"whatsapp","message":"check your email","language":"en","needs_confirmation":true}
+{"text":"Text Zain that call urgent","intent":"send_message","contact":"Zain","app":"default","message":"call urgent","language":"en","needs_confirmation":true}
+{"text":"Text Fahad that meet at gate","intent":"send_message","contact":"Fahad","app":"whatsapp","message":"meet at gate","language":"en","needs_confirmation":true}
+{"text":"Text Maryam that good morning","intent":"send_message","contact":"Maryam","app":"whatsapp","message":"good morning","language":"en","needs_confirmation":true}
+{"text":"Text Brother that bring water","intent":"send_message","contact":"Brother","app":"default","message":"bring water","language":"en","needs_confirmation":true}
+{"text":"Text Sister that homework done","intent":"send_message","contact":"Sister","app":"whatsapp","message":"homework done","language":"en","needs_confirmation":true}
+{"text":"Text Grandpa that salam to everyone","intent":"send_message","contact":"Grandpa","app":"default","message":"salam to everyone","language":"en","needs_confirmation":true}
+{"text":"Text Grandma that take care","intent":"send_message","contact":"Grandma","app":"default","message":"take care","language":"en","needs_confirmation":true}
+{"text":"Text Doctor that fever is down","intent":"send_message","contact":"Doctor","app":"sms","message":"fever is down","language":"en","needs_confirmation":true}
+{"text":"Text Teacher that assignment submitted","intent":"send_message","contact":"Teacher","app":"sms","message":"assignment submitted","language":"en","needs_confirmation":true}
+{"text":"Open files app","intent":"open_app","contact":null,"app":"files","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open contacts","intent":"open_app","contact":null,"app":"contacts","message":null,"language":"en","needs_confi
+{"text":"Call Umar on imo audio","intent":"make_call","contact":"Umar","app":"imo","message":"audio","language":"en","needs_confirmation":true}
+{"text":"Call Ali on imo audio","intent":"make_call","contact":"Ali","app":"imo","message":"audio","language":"en","needs_confirmation":true}
+{"text":"Call Saad on imo audio","intent":"make_call","contact":"Saad","app":"imo","message":"audio","language":"en","needs_confirmation":true}
+{"text":"Call Ahmed on imo audio","intent":"make_call","contact":"Ahmed","app":"imo","message":"audio","language":"en","needs_confirmation":true}
+{"text":"Call Bilal on imo audio","intent":"make_call","contact":"Bilal","app":"imo","message":"audio","language":"en","needs_confirmation":true}
+{"text":"Call Khalid on imo audio","intent":"make_call","contact":"Khalid","app":"imo","message":"audio","language":"en","needs_confirmation":true}
+{"text":"Call Zain on imo audio","intent":"make_call","contact":"Zain","app":"imo","message":"audio","language":"en","needs_confirmation":true}
+{"text":"Call Fahad on imo audio","intent":"make_call","contact":"Fahad","app":"imo","message":"audio","language":"en","needs_confirmation":true}
+{"text":"Call Maryam on imo audio","intent":"make_call","contact":"Maryam","app":"imo","message":"audio","language":"en","needs_confirmation":true}
+{"text":"Call Ayesha on imo audio","intent":"make_call","contact":"Ayesha","app":"imo","message":"audio","language":"en","needs_confirmation":true}
+{"text":"Video call Mom on WhatsApp","intent":"make_call","contact":"Mom","app":"whatsapp","message":"video","language":"en","needs_confirmation":true}
+{"text":"Video call Dad on WhatsApp","intent":"make_call","contact":"Dad","app":"whatsapp","message":"video","language":"en","needs_confirmation":true}
+{"text":"Video call Umar on WhatsApp","intent":"make_call","contact":"Umar","app":"whatsapp","message":"video","language":"en","needs_confirmation":true}
+{"text":"Video call Ali on WhatsApp","intent":"make_call","contact":"Ali","app":"whatsapp","message":"video","language":"en","needs_confirmation":true}
+{"text":"Video call Saad on imo","intent":"make_call","contact":"Saad","app":"imo","message":"video","language":"en","needs_confirmation":true}
+{"text":"Video call Ahmed on imo","intent":"make_call","contact":"Ahmed","app":"imo","message":"video","language":"en","needs_confirmation":true}
+{"text":"Video call Bilal on WhatsApp","intent":"make_call","contact":"Bilal","app":"whatsapp","message":"video","language":"en","needs_confirmation":true}
+{"text":"Video call Khalid on imo","intent":"make_call","contact":"Khalid","app":"imo","message":"video","language":"en","needs_confirmation":true}
+{"text":"Video call Zain on WhatsApp","intent":"make_call","contact":"Zain","app":"whatsapp","message":"video","language":"en","needs_confirmation":true}
+{"text":"Video call Fahad on imo","intent":"make_call","contact":"Fahad","app":"imo","message":"video","language":"en","needs_confirmation":true}
+{"text":"Send Umar an SMS saying call me urgent","intent":"send_message","contact":"Umar","app":"sms","message":"call me urgent","language":"en","needs_confirmation":true}
+{"text":"Send Mom a WhatsApp message saying I am home","intent":"send_message","contact":"Mom","app":"whatsapp","message":"I am home","language":"en","needs_confirmation":true}
+{"text":"Send Dad a WhatsApp message saying ok","intent":"send_message","contact":"Dad","app":"whatsapp","message":"ok","language":"en","needs_confirmation":true}
+{"text":"Send Ali an SMS saying reaching soon","intent":"send_message","contact":"Ali","app":"sms","message":"reaching soon","language":"en","needs_confirmation":true}
+{"text":"Send Saad an SMS saying thanks","intent":"send_message","contact":"Saad","app":"sms","message":"thanks","language":"en","needs_confirmation":true}
+{"text":"Send Ahmed an SMS saying see you","intent":"send_message","contact":"Ahmed","app":"sms","message":"see you","language":"en","needs_confirmation":true}
+{"text":"Send Bilal a WhatsApp message saying check chat","intent":"send_message","contact":"Bilal","app":"whatsapp","message":"check chat","language":"en","needs_confirmation":true}
+{"text":"Send Khalid an imo message saying hello","intent":"send_message","contact":"Khalid","app":"imo","message":"hello","language":"en","needs_confirmation":true}
+{"text":"Send Zain an imo message saying call back","intent":"send_message","contact":"Zain","app":"imo","message":"call back","language":"en","needs_confirmation":true}
+{"text":"Send Fahad an SMS saying done","intent":"send_message","contact":"Fahad","app":"sms","message":"done","language":"en","needs_confirmation":true}
+{"text":"Send Maryam an SMS saying happy birthday","intent":"send_message","contact":"Maryam","app":"sms","message":"happy birthday","language":"en","needs_confirmation":true}
+{"text":"Send Ayesha a WhatsApp message saying notes sent","intent":"send_message","contact":"Ayesha","app":"whatsapp","message":"notes sent","language":"en","needs_confirmation":true}
+{"text":"Send Brother an imo message saying come fast","intent":"send_message","contact":"Brother","app":"imo","message":"come fast","language":"en","needs_confirmation":true}
+{"text":"Send Sister an imo message saying good night","intent":"send_message","contact":"Sister","app":"imo","message":"good night","language":"en","needs_confirmation":true}
+{"text":"Send Grandpa an imo message saying salam","intent":"send_message","contact":"Grandpa","app":"imo","message":"salam","language":"en","needs_confirmation":true}
+{"text":"Send Grandma an imo message saying miss you","intent":"send_message","contact":"Grandma","app":"imo","message":"miss you","language":"en","needs_confirmation":true}
+{"text":"Send Doctor a WhatsApp message saying report attached","intent":"send_message","contact":"Doctor","app":"whatsapp","message":"report attached","language":"en","needs_confirmation":true}
+{"text":"Send Teacher a WhatsApp message saying absent today","intent":"send_message","contact":"Teacher","app":"whatsapp","message":"absent today","language":"en","needs_confirmation":true}
+{"text":"Text Umar that I will call after class","intent":"send_message","contact":"Umar","app":"default","message":"I will call after class","language":"en","needs_confirmation":true}
+{"text":"Text Ali that open the door","intent":"send_message","contact":"Ali","app":"default","message":"open the door","language":"en","needs_confirmation":true}
+{"text":"Text Saad that wait a minute","intent":"send_message","contact":"Saad","app":"default","message":"wait a minute","language":"en","needs_confirmation":true}
+{"text":"Text Ahmed that battery is full","intent":"send_message","contact":"Ahmed","app":"default","message":"battery is full","language":"en","needs_confirmation":true}
+{"text":"Text Bilal that Wi-Fi is down","intent":"send_message","contact":"Bilal","app":"default","message":"Wi-Fi is down","language":"en","needs_confirmation":true}
+{"text":"Text Khalid that send the link","intent":"send_message","contact":"Khalid","app":"default","message":"send the link","language":"en","needs_confirmation":true}
+{"text":"Text Zain that I am inside","intent":"send_message","contact":"Zain","app":"default","message":"I am inside","language":"en","needs_confirmation":true}
+{"text":"Text Fahad that call me now","intent":"send_message","contact":"Fahad","app":"default","message":"call me now","language":"en","needs_confirmation":true}
+{"text":"Text Maryam that please reply","intent":"send_message","contact":"Maryam","app":"default","message":"please reply","language":"en","needs_confirmation":true}
+{"text":"Text Ayesha that thank you so much","intent":"send_message","contact":"Ayesha","app":"default","message":"thank you so much","language":"en","needs_confirmation":true}
+{"text":"Turn on Wi-Fi hotspot","intent":"toggle_setting","contact":null,"app":"hotspot","message":"on","language":"en","needs_confirmation":false}
+{"text":"Turn off Wi-Fi hotspot","intent":"toggle_setting","contact":null,"app":"hotspot","message":"off","language":"en","needs_confirmation":false}
+{"text":"Set alarm for 5:30 AM","intent":"set_reminder","contact":null,"app":"clock","message":"5:30 AM","language":"en","needs_confirmation":false}
+{"text":"Set alarm for 11 PM","intent":"set_reminder","contact":null,"app":"clock","message":"11 PM","language":"en","needs_confirmation":false}
+{"text":"Set timer for 1 minute","intent":"set_reminder","contact":null,"app":"clock","message":"timer 1 minute","language":"en","needs_confirmation":false}
+{"text":"Set timer for 15 minutes","intent":"set_reminder","contact":null,"app":"clock","message":"timer 15 minutes","language":"en","needs_confirmation":false}
+{"text":"Set timer for 30 minutes","intent":"set_reminder","contact":null,"app":"clock","message":"timer 30 minutes","language":"en","needs_confirmation":false}
+{"text":"Remind me to charge phone at 4 PM","intent":"set_reminder","contact":null,"app":"clock","message":"4 PM charge phone","language":"en","needs_confirmation":false}
+{"text":"Remind me to check messages at 8 PM","intent":"set_reminder","contact":null,"app":"clock","message":"8 PM check messages","language":"en","needs_confirmation":false}
+{"text":"Remind me tomorrow at 7 AM","intent":"set_reminder","contact":null,"app":"clock","message":"tomorrow 7 AM","language":"en","needs_confirmation":false}
+{"text":"Remind me in 10 minutes","intent":"set_reminder","contact":null,"app":"clock","message":"10 minutes","language":"en","needs_confirmation":false}
+{"text":"Remind me in 1 hour","intent":"set_reminder","contact":null,"app":"clock","message":"1 hour","language":"en","needs_confirmation":false}
+{"text":"Open sound settings","intent":"open_app","contact":null,"app":"settings","message":"sound","language":"en","needs_confirmation":false}
+{"text":"Open display settings","intent":"open_app","contact":null,"app":"settings","message":"display","language":"en","needs_confirmation":false}
+{"text":"Open location settings","intent":"open_app","contact":null,"app":"settings","message":"location","language":"en","needs_confirmation":false}
+{"text":"Open security settings","intent":"open_app","contact":null,"app":"settings","message":"security","language":"en","needs_confirmation":false}
+{"text":"Open about phone settings","intent":"open_app","contact":null,"app":"settings","message":"about","language":"en","needs_confirmation":false}
+{"text":"Open developer options","intent":"open_app","contact":null,"app":"settings","message":"developer","language":"en","needs_confirmation":false}
+{"text":"Open accessibility settings","intent":"open_app","contact":null,"app":"settings","message":"accessibility","language":"en","needs_confirmation":false}
+{"text":"Open network settings","intent":"open_app","contact":null,"app":"settings","message":"network","language":"en","needs_confirmation":false}
+{"text":"Open backup settings","intent":"open_app","contact":null,"app":"settings","message":"backup","language":"en","needs_confirmation":false}
+{"text":"Open date and time settings","intent":"open_app","contact":null,"app":"settings","message":"date_time","language":"en","needs_confirmation":false}
+{"text":"Set volume to 10 percent","intent":"toggle_setting","contact":null,"app":"volume","message":"10","language":"en","needs_confirmation":false}
+{"text":"Set volume to 25 percent","intent":"toggle_setting","contact":null,"app":"volume","message":"25","language":"en","needs_confirmation":false}
+{"text":"Set volume to 75 percent","intent":"toggle_setting","contact":null,"app":"volume","message":"75","language":"en","needs_confirmation":false}
+{"text":"Set volume to 90 percent","intent":"toggle_setting","contact":null,"app":"volume","message":"90","language":"en","needs_confirmation":false}
+{"text":"Set brightness to 20 percent","intent":"toggle_setting","contact":null,"app":"brightness","message":"20","language":"en","needs_confirmation":false}
+{"text":"Set brightness to 50 percent","intent":"toggle_setting","contact":null,"app":"brightness","message":"50","language":"en","needs_confirmation":false}
+{"text":"Set brightness to 80 percent","intent":"toggle_setting","contact":null,"app":"brightness","message":"80","language":"en","needs_confirmation":false}
+{"text":"Set brightness to 100 percent","intent":"toggle_setting","contact":null,"app":"brightness","message":"100","language":"en","needs_confirmation":false}
+{"text":"Turn on alarm volume","intent":"toggle_setting","contact":null,"app":"alarm_volume","message":"on","language":"en","needs_confirmation":false}
+{"text":"Turn off alarm volume","intent":"toggle_setting","contact":null,"app":"alarm_volume","message":"off","language":"en","needs_confirmation":false}
+{"text":"Turn on call volume","intent":"toggle_setting","contact":null,"app":"call_volume","message":"on","language":"en","needs_confirmation":false}
+{"text":"Turn off call volume","intent":"toggle_setting","contact":null,"app":"call_volume","message":"off","language":"en","needs_confirmation":false}
+{"text":"Enable night light","intent":"toggle_setting","contact":null,"app":"night_light","message":"on","language":"en","needs_confirmation":false}
+{"text":"Disable night light","intent":"toggle_setting","contact":null,"app":"night_light","message":"off","language":"en","needs_confirmation":false}
+{"text":"Enable reading mode","intent":"toggle_setting","contact":null,"app":"reading_mode","message":"on","language":"en","needs_confirmation":false}
+{"text":"Disable reading mode","intent":"toggle_setting","contact":null,"app":"reading_mode","message":"off","language":"en","needs_confirmation":false}
+{"text":"Enable data saver","intent":"toggle_setting","contact":null,"app":"data_saver","message":"on","language":"en","needs_confirmation":false}
+{"text":"Disable data saver","intent":"toggle_setting","contact":null,"app":"data_saver","message":"off","language":"en","needs_confirmation":false}
+{"text":"Enable GPS","intent":"toggle_setting","contact":null,"app":"location","message":"on","language":"en","needs_confirmation":false}
+{"text":"Disable GPS","intent":"toggle_setting","contact":null,"app":"location","message":"off","language":"en","needs_confirmation":false}
+{"text":"Show recent calls","intent":"open_app","contact":null,"app":"phone","message":"recent_calls","language":"en","needs_confirmation":false}
+{"text":"Show call history","intent":"open_app","contact":null,"app":"phone","message":"call_history","language":"en","needs_confirmation":false}
+{"text":"Open contacts search","intent":"open_app","contact":null,"app":"contacts","message":"search","language":"en","needs_confirmation":false}
+{"text":"Delete last SMS","intent":"open_app","contact":null,"app":"sms","message":"delete_last","language":"en","needs_confirmation":true}
+{"text":"Open spam messages","intent":"open_app","contact":null,"app":"sms","message":"spam","language":"en","needs_confirmation":false}
+{"text":"Open archived chats","intent":"open_app","contact":null,"app":"whatsapp","message":"archived","language":"en","needs_confirmation":false}
+{"text":"Open WhatsApp camera","intent":"open_app","contact":null,"app":"whatsapp","message":"camera","language":"en","needs_confirmation":false}
+{"text":"Open imo calls","intent":"open_app","contact":null,"app":"imo","message":"calls","language":"en","needs_confirmation":false}
+{"text":"Open imo contacts","intent":"open_app","contact":null,"app":"imo","message":"contacts","language":"en","needs_confirmation":false}
+{"text":"Open YouTube subscriptions","intent":"open_app","contact":null,"app":"youtube","message":"subscriptions","language":"en","needs_confirmation":false}
+{"text":"Open YouTube history","intent":"open_app","contact":null,"app":"youtube","message":"history","language":"en","needs_confirmation":false}
+{"text":"Open YouTube downloads","intent":"open_app","contact":null,"app":"youtube","message":"downloads","language":"en","needs_confirmation":false}
+{"text":"Search videos on YouTube","intent":"open_app","contact":null,"app":"youtube","message":"search_videos","language":"en","needs_confirmation":false}
+{"text":"Open Chrome downloads","intent":"open_app","contact":null,"app":"chrome","message":"downloads","language":"en","needs_confirmation":false}
+{"text":"Open Chrome bookmarks","intent":"open_app","contact":null,"app":"chrome","message":"bookmarks","language":"en","needs_confirmation":false}
+{"text":"Close all browser tabs","intent":"open_app","contact":null,"app":"chrome","message":"close_all_tabs","language":"en","needs_confirmation":true}
+{"text":"Open Play Store updates","intent":"open_app","contact":null,"app":"play_store","message":"updates","language":"en","needs_confirmation":false}
+{"text":"Open Appstore downloads","intent":"open_app","contact":null,"app":"amazon_appstore","message":"downloads","language":"en","needs_confirmation":false}
+{"text":"Open GitHub notifications","intent":"open_app","contact":null,"app":"github","message":"notifications","language":"en","needs_confirmation":false}
+{"text":"Open Shaheen Empire home","intent":"open_app","contact":null,"app":"browser","message":"shaheen_empire_home","language":"en","needs_confirmation":false}
+{"text":"Open Shaheen Daily Arena quiz","intent":"open_app","contact":null,"app":"browser","message":"shaheen_arena_quiz","language":"en","needs_confirmation":false}
+{"text":"Open Shaheen Calculator","intent":"open_app","contact":null,"app":"shaheen_calculator","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Shaheen Tip Calculator","intent":"open_app","contact":null,"app":"shaheen_tip_calculator","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Shaheen Messenger","intent":"open_app","contact":null,"app":"shaheen_messenger","message":null,"language":"en","needs_confirmation":false}
+{"text":"Open Tech Shine channel","intent":"open_app","contact":null,"app":"youtube","message":"tech_shine","language":"en","needs_confirmation":false}
+{"text":"Play last track","intent":"toggle_setting","contact":null,"app":"music","message":"play_last","language":"en","needs_confirmation":false}
+{"text":"Shuffle music","intent":"toggle_setting","contact":null,"app":"music","message":"shuffle","language":"en","needs_confirmation":false}
+{"text":"Repeat music","intent":"toggle_setting","contact":null,"app":"music","message":"repeat","language":"en","needs_confirmation":false}
+{"text":"Open equalizer","intent":"open_app","contact":null,"app":"music","message":"equalizer","language":"en","needs_confirmation":false}
+{"text":"Take a front selfie","intent":"toggle_setting","contact":null,"app":"camera","message":"selfie","language":"en","needs_confirmation":false}
+{"text":"Switch to rear camera","intent":"toggle_setting","contact":null,"app":"camera","message":"rear","language":"en","needs_confirmation":false}
+{"text":"Pause video recording","intent":"toggle_setting","contact":null,"app":"camera","message":"pause_video","language":"en","needs_confirmation":false}
+{"text":"Stop video recording","intent":"toggle_setting","contact":null,"app":"camera","message":"stop_video","language":"en","needs_confirmation":false}
+{"text":"Open camera gallery","intent":"open_app","contact":null,"app":"camera","message":"gallery","language":"en","needs_confirmation":false}
+{"text":"Open screenshots folder","intent":"open_app","contact":null,"app":"files","message":"screenshots","language":"en","needs_confirmation":false}
+{"text":"Open documents folder","intent":"open_app","contact":null,"app":"files","message":"documents","language":"en","needs_confirmation":false}
+{"text":"Open audio folder","intent":"open_app","contact":null,"app":"files","message":"audio","language":"en","needs_confirmation":false}
+{"text":"Empty trash folder","intent":"open_app","contact":null,"app":"files","message":"empty_trash","language":"en","needs_confirmation":true}
+{"text":"Check free storage","intent":"toggle_setting","contact":null,"app":"storage","message":"status","language":"en","needs_confirmation":false}
+{"text":"Check RAM usage","in
+{"text":"اذان کا وقت کب ہے","intent":"open_app","contact":null,"app":"prayer_times","message":"next","language":"ur","needs_confirmation":false}
+{"text":"فجر کا الارم لگا دو","intent":"set_reminder","contact":null,"app":"clock","message":"fajr","language":"ur","needs_confirmation":false}
+{"text":"مغرب کی یاد دہانی لگا دو","intent":"set_reminder","contact":null,"app":"clock","message":"maghrib","language":"ur","needs_confirmation":false}
+{"text":"قبلہ رخ دکھاؤ","intent":"open_app","contact":null,"app":"qibla","message":null,"language":"ur","needs_confirmation":false}
+{"text":"کمپاس کھول دو","intent":"open_app","contact":null,"app":"compass","message":null,"language":"ur","needs_confirmation":false}
+{"text":"قریبی مسجد کا راستہ بتاؤ","intent":"open_app","contact":null,"app":"maps","message":"mosque","language":"ur","needs_confirmation":false}
+{"text":"قریبی ہسپتال تلاش کرو","intent":"open_app","contact":null,"app":"maps","message":"hospital","language":"ur","needs_confirmation":false}
+{"text":"قریبی میڈیکل اسٹور دکھاؤ","intent":"open_app","contact":null,"app":"maps","message":"pharmacy","language":"ur","needs_confirmation":false}
+{"text":"قریبی پٹرول پمپ دکھاؤ","intent":"open_app","contact":null,"app":"maps","message":"petrol_pump","language":"ur","needs_confirmation":false}
+{"text":"ٹریفک کی صورتحال دکھاؤ","intent":"open_app","contact":null,"app":"maps","message":"traffic","language":"ur","needs_confirmation":false}
+{"text":"لائیو لوکیشن شیئر کرو","intent":"open_app","contact":null,"app":"maps","message":"share_location","language":"ur","needs_confirmation":false}
+{"text":"گھر کے لیے نیویگیشن شروع کرو","intent":"open_app","contact":null,"app":"maps","message":"navigate_home","language":"ur","needs_confirmation":false}
+{"text":"نیویگیشن بند کر دو","intent":"toggle_setting","contact":null,"app":"maps","message":"stop_nav","language":"ur","needs_confirmation":false}
+{"text":"طلوع آفتاب کا وقت بتاؤ","intent":"toggle_setting","contact":null,"app":"weather","message":"sunrise","language":"ur","needs_confirmation":false}
+{"text":"غروب آفتاب کا وقت بتاؤ","intent":"toggle_setting","contact":null,"app":"weather","message":"sunset","language":"ur","needs_confirmation":false}
+{"text":"ہوا کا معیار چیک کرو","intent":"toggle_setting","contact":null,"app":"weather","message":"aqi","language":"ur","needs_confirmation":false}
+{"text":"گھنٹے کے حساب سے موسم دکھاؤ","intent":"open_app","contact":null,"app":"weather","message":"hourly","language":"ur","needs_confirmation":false}
+{"text":"ہفتہ وار موسم دکھاؤ","intent":"open_app","contact":null,"app":"weather","message":"weekly","language":"ur","needs_confirmation":false}
+{"text":"کیلنڈر میں نیا ایونٹ بناؤ","intent":"open_app","contact":null,"app":"calendar","message":"new_event","language":"ur","needs_confirmation":false}
+{"text":"آج کا شیڈول دکھاؤ","intent":"open_app","contact":null,"app":"calendar","message":"today","language":"ur","needs_confirmation":false}
+{"text":"آنے والے ایونٹس دکھاؤ","intent":"open_app","contact":null,"app":"calendar","message":"upcoming","language":"ur","needs_confirmation":false}
+{"text":"نوٹس میں تلاش کرو","intent":"open_app","contact":null,"app":"notes","message":"search","language":"ur","needs_confirmation":false}
+{"text":"سب سے اوپر والا نوٹ پن کر دو","intent":"toggle_setting","contact":null,"app":"notes","message":"pin_top","language":"ur","needs_confirmation":false}
+{"text":"وائس میمو شروع کرو","intent":"toggle_setting","contact":null,"app":"recorder","message":"memo_start","language":"ur","needs_confirmation":false}
+{"text":"وائس میمو محفوظ کرو","intent":"toggle_setting","contact":null,"app":"recorder","message":"memo_save","language":"ur","needs_confirmation":false}
+{"text":"نہ پڑھی گئی ای میلز کھولو","intent":"open_app","contact":null,"app":"email","message":"unread","language":"ur","needs_confirmation":false}
+{"text":"نئی ای میل لکھو","intent":"open_app","contact":null,"app":"email","message":"compose","language":"ur","needs_confirmation":false}
+{"text":"ان باکس ریفریش کرو","intent":"toggle_setting","contact":null,"app":"email","message":"refresh","language":"ur","needs_confirmation":false}
+{"text":"بھیجی گئی ای میلز دکھاؤ","intent":"open_app","contact":null,"app":"email","message":"sent","language":"ur","needs_confirmation":false}
+{"text":"ڈرافٹس فولڈر کھولو","intent":"open_app","contact":null,"app":"email","message":"drafts","language":"ur","needs_confirmation":false}
+{"text":"آٹو سنک آن کر دو","intent":"toggle_setting","contact":null,"app":"sync","message":"on","language":"ur","needs_confirmation":false}
+{"text":"آٹو سنک بند کر دو","intent":"toggle_setting","contact":null,"app":"sync","message":"off","language":"ur","needs_confirmation":false}
+{"text":"سب اکاؤنٹس سنک کرو","intent":"toggle_setting","contact":null,"app":"sync","message":"now","language":"ur","needs_confirmation":false}
+{"text":"کیو آر اسکینر کھولو","intent":"open_app","contact":null,"app":"camera","message":"qr_scanner","language":"ur","needs_confirmation":false}
+{"text":"ایج پینل آن کر دو","intent":"toggle_setting","contact":null,"app":"edge_panel","message":"on","language":"ur","needs_confirmation":false}
+{"text":"ایج پینل بند کر دو","intent":"toggle_setting","contact":null,"app":"edge_panel","message":"off","language":"ur","needs_confirmation":false}
+{"text":"اسمارٹ اسٹے آن کر دو","intent":"toggle_setting","contact":null,"app":"smart_stay","message":"on","language":"ur","needs_confirmation":false}
+{"text":"اسمارٹ اسٹے بند کر دو","intent":"toggle_setting","contact":null,"app":"smart_stay","message":"off","language":"ur","needs_confirmation":false}
+{"text":"ڈولبی ایٹموس آن کر دو","intent":"toggle_setting","contact":null,"app":"audio","message":"dolby_on","language":"ur","needs_confirmation":false}
+{"text":"ڈولبی ایٹموس بند کر دو","intent":"toggle_setting","contact":null,"app":"audio","message":"dolby_off","language":"ur","needs_confirmation":false}
+{"text":"گیم بوسٹر کھولو","intent":"open_app","contact":null,"app":"game_mode","message":"open","language":"ur","needs_confirmation":false}
+{"text":"گیم موڈ آن کر دو","intent":"toggle_setting","contact":null,"app":"game_mode","message":"on","language":"ur","needs_confirmation":false}
+{"text":"گیم موڈ بند کر دو","intent":"toggle_setting","contact":null,"app":"game_mode","message":"off","language":"ur","needs_confirmation":false}
+{"text":"ڈیٹا کا استعمال چیک کرو","intent":"open_app","contact":null,"app":"settings","message":"data_usage","language":"ur","needs_confirmation":false}
+{"text":"موبائل ڈیٹا کی حد مقرر کرو","intent":"open_app","contact":null,"app":"settings","message":"data_limit","language":"ur","needs_confirmation":false}
+{"text":"ایمرجنسی ایس او ایس آن کر دو","intent":"toggle_setting","contact":null,"app":"sos","message":"on","language":"ur","needs_confirmation":true}
+{"text":"ڈیجیٹل والیٹ کھولو","intent":"open_app","contact":null,"app":"wallet","message":null,"language":"ur","needs_confirmation":false}
+{"text":"والیٹ لاک کر دو","intent":"toggle_setting","contact":null,"app":"wallet","message":"lock","language":"ur","needs_confirmation":true}
+{"text":"اسکرین ٹائم رپورٹ دکھاؤ","intent":"open_app","contact":null,"app":"digital_wellbeing","message":"screen_time","language":"ur","needs_confirmation":false}
+{"text":"فوکس موڈ آن کر دو","intent":"toggle_setting","contact":null,"app":"digital_wellbeing","message":"focus_on","language":"ur","needs_confirmation":false}
+{"text":"فوکس موڈ بند کر دو","intent":"toggle_setting","contact":null,"app":"digital_wellbeing","message":"focus_off","language":"ur","needs_confirmation":false}
+{"text":"بیڈ ٹائم موڈ آن کر دو","intent":"toggle_setting","contact":null,"app":"digital_wellbeing","message":"bedtime_on","language":"ur","needs_confirmation":false}
+{"text":"بیڈ ٹائم موڈ بند کر دو","intent":"toggle_setting","contact":null,"app":"digital_wellbeing","message":"bedtime_off","language":"ur","needs_confirmation":false}
+{"text":"پرنٹ اسپولر کھولو","intent":"open_app","contact":null,"app":"settings","message":"print","language":"ur","needs_confirmation":false}
+{"text":"نیا بلوٹوتھ ڈیوائس جوڑو","intent":"open_app","contact":null,"app":"settings","message":"pair_bluetooth","language":"ur","needs_confirmation":false}
+{"text":"بلوٹوتھ ڈیوائس منقطع کرو","intent":"toggle_setting","contact":null,"app":"bluetooth","message":"disconnect","language":"ur","needs_confirmation":false}
+{"text":"محفوظ وائی فائی بھول جاؤ","intent":"open_app","contact":null,"app":"settings","message":"saved_wifi","language":"ur","needs_confirmation":true}
+{"text":"وائی فائی نیٹ ورکس اسکین کرو","intent":"toggle_setting","contact":null,"app":"wifi","message":"scan","language":"ur","needs_confirmation":false}
+{"text":"ون ہینڈڈ موڈ آن کر دو","intent":"toggle_setting","contact":null,"app":"one_handed","message":"on","language":"ur","needs_confirmation":false}
+{"text":"ون ہینڈڈ موڈ بند کر دو","intent":"toggle_setting","contact":null,"app":"one_handed","message":"off","language":"ur","needs_confirmation":false}
+{"text":"اسپلٹ اسکرین آن کر دو","intent":"toggle_setting","contact":null,"app":"split_screen","message":"on","language":"ur","needs_confirmation":false}
+{"text":"اسپلٹ اسکرین بند کرو","intent":"toggle_setting","contact":null,"app":"split_screen","message":"off","language":"ur","needs_confirmation":false}
+{"text":"فلوٹنگ ونڈو کھولو","intent":"toggle_setting","contact":null,"app":"floating_window","message":"open","language":"ur","needs_confirmation":false}
+{"text":"فلوٹنگ ونڈو بند کرو","intent":"toggle_setting","contact":null,"app":"floating_window","message":"close","language":"ur","needs_confirmation":false}
+{"text":"ایپ لاک آن کر دو","intent":"toggle_setting","contact":null,"app":"app_lock","message":"on","language":"ur","needs_confirmation":true}
+{"text":"ایپ لاک بند کر دو","intent":"toggle_setting","contact":null,"app":"app_lock","message":"off","language":"ur","needs_confirmation":true}
+{"text":"کاسٹ اسکرین آن کر دو","intent":"open_app","contact":null,"app":"settings","message":"cast","language":"ur","needs_confirmation":false}
+{"text":"کاسٹ اسکرین بند کر دو","intent":"toggle_setting","contact":null,"app":"cast","message":"off","language":"ur","needs_confirmation":false}
+{"text":"رومنگ آن کر دو","intent":"toggle_setting","contact":null,"app":"roaming","message":"on","language":"ur","needs_confirmation":true}
+{"text":"رومنگ بند کر دو","intent":"toggle_setting","contact":null,"app":"roaming","message":"off","language":"ur","needs_confirmation":false}
+{"text":"وی پی این آن کر دو","intent":"toggle_setting","contact":null,"app":"vpn","message":"on","language":"ur","needs_confirmation":false}
+{"text":"وی پی این بند کر دو","intent":"toggle_setting","contact":null,"app":"vpn","message":"off","language":"ur","needs_confirmation":false}
+{"text":"سم کی حالت دکھاؤ","intent":"open_app","contact":null,"app":"settings","message":"sim_status","language":"ur","needs_confirmation":false}
+{"text":"ڈیفالٹ سم بدلو","intent":"open_app","contact":null,"app":"settings","message":"sim_manager","language":"ur","needs_confirmation":false}
+{"text":"آئی ایم ای آئی نمبر دکھاؤ","intent":"open_app","contact":null,"app":"settings","message":"imei","language":"ur","needs_confirmation":false}
+{"text":"سافٹ ویئر اپ ڈیٹ چیک کرو","intent":"open_app","contact":null,"app":"settings","message":"system_update","language":"ur","needs_confirmation":false}
+{"text":"ایپ کیشے صاف کرو","intent":"toggle_setting","contact":null,"app":"settings","message":"clear_cache","language":"ur","needs_confirmation":true}
+{"text":"ریم کا استعمال چیک کرو","intent":"toggle_setting","contact":null,"app":"memory","message":"status","language":"ur","needs_confirmation":false}
+{"text":"خالی اسٹوریج چیک کرو","intent":"toggle_setting","contact":null,"app":"storage","message":"status","language":"ur","needs_confirmation":false}
+{"text":"ری سائیکل بن خالی کر دو","intent":"open_app","contact":null,"app":"files","message":"empty_trash","language":"ur","needs_confirmation":true}
+{"text":"آڈیو فولڈر کھولو","intent":"open_app","contact":null,"app":"files","message":"audio","language":"ur","needs_confirmation":false}
+{"text":"دستاویزات کا فولڈر کھولو","intent":"open_app","contact":null,"app":"files","message":"documents","language":"ur","needs_confirmation":false}
+{"text":"اسکرین شاٹس فولڈر کھولو","intent":"open_app","contact":null,"app":"files","message":"screenshots","language":"ur","needs_confirmation":false}
+{"text":"ایکولائزر کھولو","intent":"open_app","contact":null,"app":"music","message":"equalizer","language":"ur","needs_confirmation":false}
+{"text":"میوزک شفل کر دو","intent":"toggle_setting","contact":null,"app":"music","message":"shuffle","language":"ur","needs_confirmation":false}
+{"text":"گانا ریپیٹ پر لگا دو","intent":"toggle_setting","contact":null,"app":"music","message":"repeat","language":"ur","needs_confirmation":false}
+{"text":"پچھلا ٹریک چلاؤ","intent":"toggle_setting","contact":null,"app":"music","message":"play_last","language":"ur","needs_confirmation":false}
+{"text":"سیلفی لے لو","intent":"toggle_setting","contact":null,"app":"camera","message":"selfie","language":"ur","needs_confirmation":false}
+{"text":"پچھلا کیمرہ لگا دو","intent":"toggle_setting","contact":null,"app":"camera","message":"rear","language":"ur","needs_confirmation":false}
+{"text":"ویڈیو ریکارڈنگ روک دو","intent":"toggle_setting","contact":null,"app":"camera","message":"pause_video","language":"ur","needs_confirmation":false}
+{"text":"کیمرہ گیلری کھولو","intent":"open_app","contact":null,"app":"camera","message":"gallery","language":"ur","needs_confirmation":false}
+{"text":"نائٹ لائٹ آن کر دو","intent":"toggle_setting","contact":null,"app":"night_light","message":"on","language":"ur","needs_confirmation":false}
+{"text":"نائٹ لائٹ بند کر دو","intent":"toggle_setting","contact":null,"app":"night_light","message":"off","language":"ur","needs_confirmation":false}
+{"text":"ریڈنگ موڈ آن کر دو","intent":"toggle_setting","contact":null,"app":"reading_mode","message":"on","language":"ur","needs_confirmation":false}
+{"text":"ریڈنگ موڈ بند کر دو","intent":"toggle_setting","contact":null,"app":"reading_mode","message":"off","language":"ur","needs_confirmation":false}
+{"text":"ڈیٹا سیور آن کر دو","intent":"toggle_setting","contact":null,"app":"data_saver","message":"on","language":"ur","needs_confirmation":false}
+{"text":"ڈیٹا سیور بند کر دو","intent":"toggle_setting","contact":null,"app":"data_saver","message":"off","language":"ur","needs_confirmation":false}
+{"text":"جی پی ایس آن کر دو","intent":"toggle_setting","contact":null,"app":"location","message":"on","language":"ur","needs_confirmation":false}
+{"text":"جی پی ایس بند کر دو","intent":"toggle_setting","contact":null,"app":"location","message":"off","language":"ur","needs_confirmation":false}
+{"text":"حالیہ کالز دکھاؤ","intent":"open_app","contact":null,"app":"phone","message":"recent_calls","language":"ur","needs_confirmation":false}
+{"text":"کال ہسٹری کھولو","intent":"open_app","contact":null,"app":"phone","message":"call_history","language":"ur","needs_confirmation":false}
+{"text":"آخری ایس ایم ایس مٹا دو","intent":"open_app","contact":null,"app":"sms","message":"delete_last","language":"ur","needs_confirmation":true}
+{"text":"اسپام میسجز دکھاؤ","intent":"open_app","contact":null,"app":"sms","message":"spam","language":"ur","needs_confirmation":false}
+{"text":"آرکائیو چیٹس کھولو","intent":"open_app","contact":null,"app":"whatsapp","message":"archived","language":"ur","needs_confirmation":false}
+{"text":"واٹس ایپ کیمرہ کھولو","intent":"open_app","contact":null,"app":"whatsapp","message":"camera","language":"ur","needs_confirmation":false}
+{"text":"ایمو کالز کھولو","intent":"open_app","contact":null,"app":"imo","message":"calls","language":"ur","needs_confirmation":false}
+{"text":"ایمو کانٹیکٹس کھولو","intent":"open_app","contact":null,"app":"imo","message":"contacts","language":"ur","needs_confirmation":false}
+{"text":"یوٹیوب سبسکرپشنز کھولو","intent":"open_app","contact":null,"app":"youtube","message":"subscriptions","language":"ur","needs_confirmation":false}
+{"text":"یوٹیوب ہسٹری دکھاؤ","intent":"open_app","contact":null,"app":"youtube","message":"history","language":"ur","needs_confirmation":false}
+{"text":"یوٹیوب ڈاؤن لوڈز کھولو","intent":"open_app","contact":null,"app":"youtube","message":"downloads","language":"ur","needs_confirmation":false}
+{"text":"کروم ڈاؤن لوڈز کھولو","intent":"open_app","contact":null,"app":"chrome","message":"downloads","language":"ur","needs_confirmation":false}
+{"text":"کروم بک مارکس کھولو","intent":"open_app","contact":null,"app":"chrome","message":"bookmarks","language":"ur","needs_confirmation":false}
+{"text":"براؤزر کے سارے ٹیب بند کر دو","intent":"open_app","contact":null,"app":"chrome","message":"close_all_tabs","language":"ur","needs_confirmation":true}
+{"text":"پلے اسٹور اپ ڈیٹس کھولو","intent":"open_app","contact":null,"app":"play_store","message":"updates","language":"ur","needs_confirmation":false}
+{"text":"ایپ اسٹور ڈاؤن لوڈز کھولو","intent":"open_app","contact":null,"app":"amazon_appstore","message":"downloads","language":"ur","needs_confirmation":false}
+{"text":"گٹ ہب نوٹیفکیشنز کھولو","intent":"open_app","contact":null,"app":"github","message":"notifications","language":"ur","needs_confirmation":false}
+{"text":"شاہین کیلکولیٹر کھولو","intent":"open_app","contact":null,"app":"shaheen_calculator","message":null,"language":"ur","needs_confirmation":false}
+{"text":"شاہین ٹپ کیلکولیٹر کھولو","intent":"open_app","contact":null,"app":"shaheen_tip_calculator","message":null,"language":"ur","needs_confirmation":false}
+{"text":"شاہین میسنجر کھولو","intent":"open_app","contact":null,"app":"shaheen_messenger","message":null,"language":"ur","needs_confirmation":false}
+{"text":"ٹیک شائن چینل کھولو","intent":"open_app","contact":null,"app":"youtube","message":"tech_shine","language":"ur","needs_confirmation":false}
+{"text":"شاہین ڈیلی ایرینا کھولو","intent":"open_app","contact":null,"app":"browser","message":"shaheen_daily_arena","language":"ur","needs_confirmation":false}
+{"text":"آواز 10 فیصد کر دو","intent":"toggle_setting","contact":null,"app":"volume","message":"10","language":"ur","needs_confirmation":false}
+{"text":"آواز 25 فیصد کر دو","intent":"toggle_setting","contact":null,"app":"volume","message":"25","language":"ur","needs_confirmation":false}
+{"text":"آواز 75 فیصد کر دو","intent":"toggle_setting","contact":null,"app":"volume","message":"75","language":"ur","needs_confirmation":false}
+{"text":"آواز 90 فیصد کر دو","intent":"toggle_setting","contact":null,"app":"volume","message":"90","language":"ur","needs_confirmation":false}
+{"text":"برائٹنس 20 فیصد کر دو","intent":"toggle_setting","contact":null,"app":"brightness","message":"20","language":"ur","needs_confirmation":false}
+{"text":"برائٹنس 50 فیصد کر دو","intent":"toggle_setting","contact":null,"app":"brightness","message":"50","language":"ur","needs_confirmation":false}
+{"text":"برائٹنس 80 فیصد کر دو","intent":"toggle_setting","contact":null,"app":"brightness","message":"80","language":"ur","needs_confirmation":false}
+{"text":"برائٹنس 100 فیصد کر دو","intent":"toggle_setting","contact":null,"app":"brightness","message":"100","language":"ur","needs_confirmation":false}
+{"text":"الارم کی آواز آن کر دو","intent":"toggle_setting","contact":null,"app":"alarm_volume","message":"on","language":"ur","needs_confirmation":false}
+{"text":"الارم کی آواز بند کر دو","intent":"toggle_setting","contact":null,"app":"alarm_volume","message":"off","language":"ur","needs_confirmation":false}
+{"text":"کال والیوم آن کر دو","intent":"toggle_setting","contact":null,"app":"call_volume","message":"on","language":"ur","needs_confirmation":false}
+{"text":"کال والیوم بند کر دو","intent":"toggle_setting","contact":null,"app":"call_volume","message":"off","language":"ur","needs_confirmation":false}
+{"text":"موجودہ الارم اسنوز کر دو","intent":"toggle_setting","contact":null,"app":"clock","message":"snooze","language":"ur","needs_confirmation":false}
+{"text":"موجودہ الارم بند کر دو","intent":"toggle_settin
