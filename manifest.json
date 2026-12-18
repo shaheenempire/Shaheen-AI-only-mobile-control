@@ -1,1 +1,16 @@
+{
+  "package": "com.shaheenempire.voicehome",
+  "model_name": "Shaheen AI Model",
+  "version": "1.0.0",
+  "file": "shaheen_voice_home_v1.pt",
+  "size_bytes": 361638,
+  "sha256": "6e9142d4a3113f86b09f484b000ed43ce4610c6ad32a0e6346679088c9f1f321",
+  "schema_file": "schema.json",
+  "dataset_rows": 864,
+  "metrics": {
+    "test_intent_acc": 0.9462,
+    "test_app_acc": 0.7769
+  },
+  "transparent_download": true
+}
 
